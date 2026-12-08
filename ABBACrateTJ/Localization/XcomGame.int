@@ -1,0 +1,287 @@
+[ABBReposition X2AbilityTemplate]
+LocFriendlyName="Reposition"
+LocHelpText="Once per turn, gain a movement-only action after firing a standard shot with this weapon."
+LocLongDescription="Once per turn, gain a movement-only action after firing a standard shot with this weapon."
+LocFlyOverText="Reposition"
+
+[ABBReadyForAnything X2AbilityTemplate]
+LocFriendlyName="Smart Overwatch"
+LocFlyOverText="Smart Overwatch"
+LocHelpText="Once per turn, enter Overwatch after firing a standard shot with this weapon."
+LocLongDescription="Once per turn, enter Overwatch after firing a standard shot with this weapon if you have ammo remaining."
+
+[ABBCannonCloseCombatSpecialist X2AbilityTemplate]
+LocFriendlyName="Reactive Fire"
+LocFlyOverText="Reactive Fire"
+LocHelpText="Fire a reaction shot at an enemy that moves within 5 tiles. Once per enemy per turn."
+LocLongDescription="Fire a reaction shot at an enemy that moves within 5 tiles. Uses one round and does not require Overwatch. Can fire once per enemy per turn."
+
+[FullReloadCannon_Crate X2AbilityTemplate]
+LocFriendlyName="Reload"
+LocFlyOverText="Reloading"
+LocHelpText="Fill the magazine for two actions. Ends the turn."
+LocLongDescription="Fill the magazine for two actions. Ends the turn."
+
+[ABBSureShot X2AbilityTemplate]
+LocFriendlyName="Sure Shot"
+LocFlyOverText="Sure Shot"
+LocHelpText="Once per turn, a standard shot with this pistol against a target within 4 tiles refunds one action."
+LocLongDescription="Once per turn, a standard shot with this pistol against a target within 4 tiles refunds one action, even on a miss."
+
+[ABBBreach X2AbilityTemplate]
+LocFriendlyName="Breaching Round"
+LocHelpText="Fire at an enemy. Should you miss, you rip apart the target's cover. Uses 4 ammo."
+LocLongDescription="Fire at an enemy, using 4 ammo. Should you miss, you destroy the target's cover instead. The shot has a -20 aim penalty, and grazes will becomes misses instead. Can be used once per turn."
+
+[ABBAcidBlobCV X2AbilityTemplate]
+LocFriendlyName="Launch Acid Blob"
+LocLongDescription="Launch a blob of acid at an area, which deals damage, shreds armor, ruptures targets and leaves a pool of acid, but deals no damage to terrain. The launcher's acid reserves are limited, and it must cool down between shots."
+LocHelpText="Launch a blob of acid at an area, which deals damage, shreds armor, ruptures targets and leaves a pool of acid, but deals no damage to terrain. The launcher's acid reserves are limited, and it must cool down between shots."
+
+[ABBAcidBlobMG X2AbilityTemplate]
+LocFriendlyName="Launch Acid Blob"
+LocLongDescription="Launch a blob of acid at an area, which deals damage, shreds armor, ruptures targets and leaves a pool of acid, but deals no damage to terrain. The launcher's acid reserves are limited, and it must cool down between shots."
+LocHelpText="Launch a blob of acid at an area, which deals damage, shreds armor, ruptures targets and leaves a pool of acid, but deals no damage to terrain. The launcher's acid reserves are limited, and it must cool down between shots."
+
+[ABBAcidBlobBM X2AbilityTemplate]
+LocFriendlyName="Launch Acid Blob"
+LocLongDescription="Launch a blob of acid at an area, which deals damage, shreds armor, ruptures targets and leaves a pool of acid, but deals no damage to terrain. The launcher's acid reserves are limited, and it must cool down between shots."
+LocHelpText="Launch a blob of acid at an area, which deals damage, shreds armor, ruptures targets and leaves a pool of acid, but deals no damage to terrain. The launcher's acid reserves are limited, and it must cool down between shots."
+
+[ABBActivatePsiInducer X2AbilityTemplate]
+LocFriendlyName="Activate Psi Inducer"
+LocFlyOverText="Activate Psi Inducer"
+LocLongDescription="Reset all of your ability cooldowns to zero. By default, each use of this ability takes 1 action, does not end the turn and costs 3 charges. Can be used once per turn. You start with 3 charges, and gain 1 charge for each enemy you kill."
+LocHelpText="Reset all of your ability cooldowns to zero for one action. Does not end the turn, costs 3 charges and can be used once per turn."
+LocPromotionPopupText="<Bullet/> Reset all of your ability cooldowns to zero.  By default, each use of this ability takes 1 action, does not end the turn and costs 3 charges. Can be used once per turn. <br/> <Bullet/> You start with 3 charges, and gain 1 charge for each enemy you kill. Kills do not need to be made by this weapon, but they do need to be made by the soldier wielding it.<br/>"
+
+[T1AdventWeaponLootCrate X2ItemTemplate]
+FriendlyName = "Advent Weapon Crate"
+FriendlyNamePlural = "Advent Weapon Crates"
+BriefSummary = "A crate with sophisticated security features, which no doubt contains something valuable. With a proper place to work on it, some time, and enough scientists and engineers, and some resources to counterfeit a key, I believe we can safely open the crate without triggering any of its failsafes. According to the Black Market vendor, these don't have value to anyone but collectors due to their difficulty in opening and don't sell for much."
+TacticalText = "A crate with sophisticated security features, which no doubt contains something valuable. With a proper place to work on it, some time, and enough scientists and engineers, and some resources to counterfeit a key, I believe we can safely open the crate without triggering any of its failsafes. According to the Black Market vendor, these don't have value to anyone but collectors due to their difficulty in opening and don't sell for much."
+
+[T2AdventWeaponLootCrate X2ItemTemplate]
+FriendlyName = "Enhanced Advent Weapon Crate"
+FriendlyNamePlural = "Enhanced Advent Weapon Crates"
+BriefSummary = "A crate with sophisticated security features, which no doubt contains something valuable. With a proper place to work on it, some time, and enough scientists and engineers, and some resources to counterfeit a key, I believe we can safely open the crate without triggering any of its failsafes. According to the Black Market vendor, these don't have value to anyone but collectors due to their difficulty in opening and don't sell for much."
+TacticalText = "A crate with sophisticated security features, which no doubt contains something valuable. With a proper place to work on it, some time, and enough scientists and engineers, and some resources to counterfeit a key, I believe we can safely open the crate without triggering any of its failsafes. According to the Black Market vendor, these don't have value to anyone but collectors due to their difficulty in opening and don't sell for much."
+
+[T3AdventWeaponLootCrate X2ItemTemplate]
+FriendlyName = "Master-Crafted Advent Weapon Crate"
+FriendlyNamePlural = "Master-Crafted Advent Weapon Crates"
+BriefSummary = "A crate with sophisticated security features, which no doubt contains something valuable. With a proper place to work on it, some time, and enough scientists and engineers, and some resources to counterfeit a key, I believe we can safely open the crate without triggering any of its failsafes. According to the Black Market vendor, these don't have value to anyone but collectors due to their difficulty in opening and don't sell for much."
+TacticalText = "A crate with sophisticated security features, which no doubt contains something valuable. With a proper place to work on it, some time, and enough scientists and engineers, and some resources to counterfeit a key, I believe we can safely open the crate without triggering any of its failsafes. According to the Black Market vendor, these don't have value to anyone but collectors due to their difficulty in opening and don't sell for much."
+
+[UnlockT1AdventLootCrate X2TechTemplate]
+DisplayName="Unlock Advent Weapon Crate"
+Summary="This crate has sophisticated security features, which could do anything from destroying the contents to destroying an entire room, or worse, if we don't take the time and have the right people to open it safely. For this reason, opening it by force is completely out of the question. We'll also need a small amount of resources to counterfeit a key. Each crate has a unique lock, so the key will only be good for a single use."
+
+[UnlockT2AdventLootCrate X2TechTemplate]
+DisplayName="Unlock Enhanced Advent Weapon Crate"
+Summary="This crate has sophisticated security features, which could do anything from destroying the contents to destroying an entire room, or worse, if we don't take the time and have the right people to open it safely. For this reason, opening it by force is completely out of the question. We'll also need a small amount of resources to counterfeit a key. Each crate has a unique lock, so the key will only be good for a single use."
+
+[UnlockT3AdventLootCrate X2TechTemplate]
+DisplayName="Unlock Master-Crafted Advent Weapon Crate"
+Summary="This crate has sophisticated security features, which could do anything from destroying the contents to destroying an entire room, or worse, if we don't take the time and have the right people to open it safely. For this reason, opening it by force is completely out of the question. We'll also need a small amount of resources to counterfeit a key. Each crate has a unique lock, so the key will only be good for a single use."
+
+[UnlockT1AdventLootCrateFree X2TechTemplate]
+DisplayName="Unlock Advent Weapon Crate (free)"
+Summary="This crate has sophisticated security features, which could do anything from destroying the contents to destroying an entire room, or worse, if we don't take the time and have the right people to open it safely. For this reason, opening it by force is completely out of the question. Thanks to the growth of our Science and Engineering teams, they have been able to come up with a method of safely disengaging the lock without the need of a counterfeit key."
+
+[UnlockT2AdventLootCrateFree X2TechTemplate]
+DisplayName="Unlock Enhanced Advent Weapon Crate (free)"
+Summary="This crate has sophisticated security features, which could do anything from destroying the contents to destroying an entire room, or worse, if we don't take the time and have the right people to open it safely. For this reason, opening it by force is completely out of the question. Thanks to the growth of our Science and Engineering teams, they have been able to come up with a method of safely disengaging the lock without the need of a counterfeit key."
+
+[UnlockT3AdventLootCrateFree X2TechTemplate]
+DisplayName="Unlock Master-Crafted Advent Weapon Crate (free)"
+Summary="This crate has sophisticated security features, which could do anything from destroying the contents to destroying an entire room, or worse, if we don't take the time and have the right people to open it safely. For this reason, opening it by force is completely out of the question. Thanks to the growth of our Science and Engineering teams, they have been able to come up with a method of safely disengaging the lock without the need of a counterfeit key."
+
+[ABBA_ADVENT_SMG_CV X2WeaponTemplate]
+FriendlyName="Advent SMG"
+FriendlyNamePlural="Advent SMGs"
+BriefSummary="The Advent SMG is a light weapon, allowing the user to make use of a Strafing Shot ability that grants a half-movement action following a shot. Critical hit chance and critical hit damage are both high."
+TacticalText="<Bullet/> This weapon is as accurate as a shotgun up close, and as accurate as a standard SMG at range.\n<Bullet/> The Advent SMG is best used for hit and run attacks in close quarters. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="SMG"
+
+[ABBA_ADVENT_SMG_MG X2WeaponTemplate]
+FriendlyName="Enhanced Advent SMG"
+FriendlyNamePlural="Enhanced Advent SMGs"
+BriefSummary="The Advent SMG is a light weapon, allowing the user to make use of a Strafing Shot ability that grants a half-movement action following a shot. Critical hit chance and critical hit damage are both high."
+TacticalText="<Bullet/> This weapon is as accurate as a shotgun up close, and as accurate as a standard SMG at range.\n<Bullet/> The Advent SMG is best used for hit and run attacks in close quarters. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="SMG"
+
+[ABBA_ADVENT_SMG_BM X2WeaponTemplate]
+FriendlyName="Master-crafted Advent SMG"
+FriendlyNamePlural="Master-crafted Advent SMGs"
+BriefSummary="The Advent SMG is a light weapon, allowing the user to make use of a Strafing Shot ability that grants a half-movement action following a shot. Critical hit chance and critical hit damage are both high."
+TacticalText="<Bullet/> This weapon is as accurate as a shotgun up close, and as accurate as a standard SMG at range.\n<Bullet/> The Advent SMG is best used for hit and run attacks in close quarters. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="SMG"
+
+[ABBA_ADVENT_ASSAULTRIFLE_CV X2WeaponTemplate]
+FriendlyName="Advent Enforcer Rifle"
+FriendlyNamePlural="Advent Enforcer Rifles"
+BriefSummary="The Advent Enforcer Rifle is a cutting edge pacification weapon, the next step following Advent's successful Project Miranda experiments and an alternative to our Skirmishers' bullpups. It can fire a special shot that stuns any target, including mechanical ones."
+TacticalText="<Bullet/> This rifle's accuracy does not change much regardless of the distance from the target. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="enforcer rifle"
+
+[ABBA_ADVENT_ASSAULTRIFLE_MG X2WeaponTemplate]
+FriendlyName="Enhanced Advent Enforcer Rifle"
+FriendlyNamePlural="Enhanced Advent Enforcer Rifles"
+BriefSummary="The Advent Enforcer Rifle is a cutting edge pacification weapon, the next step following Advent's successful Project Miranda experiments and an alternative to our Skirmishers' bullpups. It can fire a special shot that stuns any target, including mechanical ones."
+TacticalText="<Bullet/> This rifle's accuracy does not change much regardless of the distance from the target. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="enforcer rifle"
+
+[ABBA_ADVENT_ASSAULTRIFLE_BM X2WeaponTemplate]
+FriendlyName="Master-crafted Advent Enforcer Rifle"
+FriendlyNamePlural="Master-crafted Advent Enforcer Rifles"
+BriefSummary="The Advent Enforcer Rifle is a cutting edge pacification weapon, the next step following Advent's successful Project Miranda experiments and an alternative to our Skirmishers' bullpups. It can fire a special shot that stuns any target, including mechanical ones."
+TacticalText="<Bullet/> This rifle's accuracy does not change much regardless of the distance from the target. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="enforcer rifle"
+
+[ABBA_ADVENT_CARBINE_CV X2WeaponTemplate]
+FriendlyName="Advent Inducer Carbine"
+FriendlyNamePlural="Advent Inducer Carbines"
+BriefSummary="A variant of the Advent Priest's rifle and serving as an alternative to our soldiers' Assault Rifles, the Advent Inducer Carbine's primary function is that of a catalyst rather than a weapon. It only offers SMG-level firepower, but it also features an internal biological Psionic component, similar to a miniaturized Gatekeeper, that can manipulate the wielder's mind, body, and gear alike, resetting ability cooldowns. Try not to think about the ethical complications of this one."
+TacticalText="<Bullet/> The Advent Inducer Carbine is about as accurate as a standard Assault Rifle. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="inducer carbine"
+
+[ABBA_ADVENT_CARBINE_MG X2WeaponTemplate]
+FriendlyName="Enhanced Advent Inducer Carbine"
+FriendlyNamePlural="Enhanced Advent Inducer Carbines"
+BriefSummary="A variant of the Advent Priest's rifle and serving as an alternative to our soldiers' Assault Rifles, the Advent Inducer Carbine's primary function is that of a catalyst rather than a weapon. It only offers SMG-level firepower, but it also features an internal biological Psionic component, similar to a miniaturized Gatekeeper, that can manipulate the wielder's mind, body, and gear alike, resetting ability cooldowns. Try not to think about the ethical complications of this one."
+TacticalText="<Bullet/> The Advent Inducer Carbine is about as accurate as a standard Assault Rifle. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="inducer carbine"
+
+[ABBA_ADVENT_CARBINE_BM X2WeaponTemplate]
+FriendlyName="Master-crafted Advent Inducer Carbine"
+FriendlyNamePlural="Master-crafted Advent Inducer Carbines"
+BriefSummary="A variant of the Advent Priest's rifle and serving as an alternative to our soldiers' Assault Rifles, the Advent Inducer Carbine's primary function is that of a catalyst rather than a weapon. It only offers SMG-level firepower, but it also features an internal biological Psionic component, similar to a miniaturized Gatekeeper, that can manipulate the wielder's mind, body, and gear alike, resetting ability cooldowns. Try not to think about the ethical complications of this one."
+TacticalText="<Bullet/> The Advent Inducer Carbine is about as accurate as a standard Assault Rifle. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="inducer carbine"
+
+[ABBA_ADVENT_SHOTGUN_CV X2WeaponTemplate]
+FriendlyName="Advent Shotgun"
+FriendlyNamePlural="Advent Shotguns"
+BriefSummary="The Advent Shotgun is easy to handle and yet cumbersome to reload. The user will be able to hunker down automatically if they don't attack. Although its ability to hit critically is lower than a typical shotgun, the Advent Shotgun can fire breaching rounds that easily destroy any cover they hit."
+TacticalText="<Bullet/> This shotgun has two options for reloading: Single Reload, which loads one round for one action and does not end the turn, and Full Reload, which loads an entire magazine for two actions. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="shotgun"
+
+[ABBA_ADVENT_SHOTGUN_MG X2WeaponTemplate]
+FriendlyName="Enhanced Advent Shotgun"
+FriendlyNamePlural="Enhanced Advent Shotguns"
+BriefSummary="The Advent Shotgun is easy to handle and yet cumbersome to reload. The user will be able to hunker down automatically if they don't attack. Although its ability to hit critically is lower than a typical shotgun, the Advent Shotgun can fire breaching rounds that easily destroy any cover they hit."
+TacticalText="<Bullet/> This shotgun has two options for reloading: Single Reload, which loads one round for one action and does not end the turn, and Full Reload, which loads an entire magazine for two actions. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="shotgun"
+
+[ABBA_ADVENT_SHOTGUN_BM X2WeaponTemplate]
+FriendlyName="Master-crafted Advent Shotgun"
+FriendlyNamePlural="Master-crafted Advent Shotguns"
+BriefSummary="The Advent Shotgun is easy to handle and yet cumbersome to reload. The user will be able to hunker down automatically if they don't attack. Although its ability to hit critically is lower than a typical shotgun, the Advent Shotgun can fire breaching rounds that easily destroy any cover they hit."
+TacticalText="<Bullet/> This shotgun has two options for reloading: Single Reload, which loads one round for one action and does not end the turn, and Full Reload, which loads an entire magazine for two actions. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="shotgun"
+
+[ABBA_ADVENT_SCOUTRIFLE_CV X2WeaponTemplate]
+FriendlyName="Advent Scout Rifle"
+FriendlyNamePlural="Advent Scout Rifles"
+BriefSummary="The Advent Scout Rifle is designed for use by reconnaissance units. It doesn't hit as hard as a sniper rifle, but it can be fired even after moving. It can also be fired without moving and then followed up with a half-move, but only once per turn."
+TacticalText="<Bullet/> Compared to a regular sniper rifle, this rifle is a little more accurate up close, but a little less accurate at range. \n<Bullet/> The Advent Scout Rifle is a good choice for spotters, gunslingers or officers who need to keep up with the squad. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="scout rifle"
+
+[ABBA_ADVENT_SCOUTRIFLE_MG X2WeaponTemplate]
+FriendlyName="Enhanced Advent Scout Rifle"
+FriendlyNamePlural="Enhanced Advent Scout Rifles"
+BriefSummary="The Advent Scout Rifle is designed for use by reconnaissance units. It doesn't hit as hard as a sniper rifle, but it can be fired even after moving. It can also be fired without moving and then followed up with a half-move, but only once per turn."
+TacticalText="<Bullet/> Compared to a regular sniper rifle, this rifle is a little more accurate up close, but a little less accurate at range. \n<Bullet/> The Advent Scout Rifle is a good choice for spotters, gunslingers or officers who need to keep up with the squad. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="scout rifle"
+
+[ABBA_ADVENT_SCOUTRIFLE_BM X2WeaponTemplate]
+FriendlyName="Master-crafted Advent Scout Rifle"
+FriendlyNamePlural="Master-crafted Advent Scout Rifles"
+BriefSummary="The Advent Scout Rifle is designed for use by reconnaissance units. It doesn't hit as hard as a sniper rifle, but it can be fired even after moving. It can also be fired without moving and then followed up with a half-move, but only once per turn."
+TacticalText="<Bullet/> Compared to a regular sniper rifle, this rifle is a little more accurate up close, but a little less accurate at range. \n<Bullet/> The Advent Scout Rifle is a good choice for spotters, gunslingers or officers who need to keep up with the squad. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="scout rifle"
+
+[ABBA_ADVENT_BREAKERRIFLE_CV X2WeaponTemplate]
+FriendlyName="Advent Breaker Rifle"
+FriendlyNamePlural="Advent Breaker Rifles"
+BriefSummary="The Advent Breaker Rifle is a powerful alternative to the Reapers' Vektor Rifle series, which is as accurate from range, but much less so up close. It is designed to fire its entire magazine in a single burst, which means it must be reloaded after every shot. This Advent take on an auto-sniper rifle fires smaller caliber shots and has an integrated compensator, making it just as easy to land shots with overall as a standard Vektor Rifle."
+TacticalText="<Bullet/> This weapon cannot equip Auto Loaders or Extended Magazines. \n<Bullet/> The Advent Breaker Rifle is a good choice for decisive killshots as long as the soldier doesn't rely on multi-shot abilities like Banish. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="breaker rifle"
+
+[ABBA_ADVENT_BREAKERRIFLE_MG X2WeaponTemplate]
+FriendlyName="Enhanced Advent Breaker Rifle"
+FriendlyNamePlural="Enhanced Advent Breaker Rifles"
+BriefSummary="The Advent Breaker Rifle is a powerful alternative to the Reapers' Vektor Rifle series, which is as accurate from range, but much less so up close. It is designed to fire its entire magazine in a single burst, which means it must be reloaded after every shot. This Advent take on an auto-sniper rifle fires smaller caliber shots and has an integrated compensator, making it just as easy to land shots with overall as a standard Vektor Rifle."
+TacticalText="<Bullet/> This weapon cannot equip Auto Loaders or Extended Magazines. \n<Bullet/> The Advent Breaker Rifle is a good choice for decisive killshots as long as the soldier doesn't rely on multi-shot abilities like Banish. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="breaker rifle"
+
+[ABBA_ADVENT_BREAKERRIFLE_BM X2WeaponTemplate]
+FriendlyName="Master-crafted Advent Breaker Rifle"
+FriendlyNamePlural="Master-crafted Advent Breaker Rifles"
+BriefSummary="The Advent Breaker Rifle is a powerful alternative to the Reapers' Vektor Rifle series, which is as accurate from range, but much less so up close. It is designed to fire its entire magazine in a single burst, which means it must be reloaded after every shot. This Advent take on an auto-sniper rifle fires smaller caliber shots and has an integrated compensator, making it just as easy to land shots with overall as a standard Vektor Rifle."
+TacticalText="<Bullet/> This weapon cannot equip Auto Loaders or Extended Magazines. \n<Bullet/> The Advent Breaker Rifle is a good choice for decisive killshots as long as the soldier doesn't rely on multi-shot abilities like Banish. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="breaker rifle"
+
+[ABBA_ADVENT_CANNON_CV X2WeaponTemplate]
+FriendlyName="Advent Smartgun"
+FriendlyNamePlural="Advent Smartguns"
+BriefSummary="A compact cannon with electronics that allow for automatic tracking of targets. Its effective range is similar to a standard cannon or LMG while damage is slightly lower. Whenever the soldier takes a standard shot, the weapon will enter Overwatch mode. Advent Smartguns also fire automatically against hostiles in close range. Comes with a massive magazine, but reloading costs two actions."
+TacticalText="<Bullet/> Requires two actions to fire, but also enters Overwatch after firing. Regular Overwatch still costs just one action. \n<Bullet/> The Advent Smartgun is a good choice for dealing with swarms of enemies that rush in close, like the Lost or Chryssalids. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="smartgun"
+
+[ABBA_ADVENT_CANNON_MG X2WeaponTemplate]
+FriendlyName="Enhanced Advent Smartgun"
+FriendlyNamePlural="Enhanced Advent Smartguns"
+BriefSummary="A compact cannon with electronics that allow for automatic tracking of targets. Its effective range is similar to a standard cannon or LMG while damage is slightly lower. Whenever the soldier takes a standard shot, the weapon will enter Overwatch mode. Advent Smartguns also fire automatically against hostiles in close range. Comes with a massive magazine, but reloading costs two actions."
+TacticalText="<Bullet/> Requires two actions to fire, but also enters Overwatch after firing. Regular Overwatch still costs just one action. \n<Bullet/> The Advent Smartgun is a good choice for dealing with swarms of enemies that rush in close, like the Lost or Chryssalids. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="smartgun"
+
+[ABBA_ADVENT_CANNON_BM X2WeaponTemplate]
+FriendlyName="Master-crafted Advent Smartgun"
+FriendlyNamePlural="Master-crafted Advent Smartguns"
+BriefSummary="A compact cannon with electronics that allow for automatic tracking of targets. Its effective range is similar to a standard cannon or LMG while damage is slightly lower. Whenever the soldier takes a standard shot, the weapon will enter Overwatch mode. Advent Smartguns also fire automatically against hostiles in close range. Comes with a massive magazine, but reloading costs two actions."
+TacticalText="<Bullet/> Requires two actions to fire, but also enters Overwatch after firing. Regular Overwatch still costs just one action. \n<Bullet/> The Advent Smartgun is a good choice for dealing with swarms of enemies that rush in close, like the Lost or Chryssalids. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="smartgun"
+
+[ABBA_ADVENT_GRENADELAUNCHER_CV X2WeaponTemplate]
+FriendlyName="Advent Acid Launcher"
+FriendlyNamePlural="Advent Acid Launchers"
+BriefSummary="A madman's creation; the Advent Acid Launcher fires the same sorts of acid blobs that the Andromedon does. Unlike with an Andromedon's acid weapon system, this launcher cannot produce acid indefinitely and is limited to 2 charges per mission. Although it resembles a standard grenade launcher on the outside, its internals were designed for its own acid blob rounds only and cannot fire grenades. The launcher must cool down between shots."
+TacticalText="<Bullet/> Cannot launch grenades, and thus provides no range or radius bonus to them. \n<Bullet/> The Advent Acid Launcher deals pure acid damage, and as such will not destroy loot, is not resisted by abilities like Blast Padding, and won't attract Lost very quickly, but won't deal any damage at all to enemies immune to acid like Andromedons or Bio Division units. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="acid launcher"
+
+[ABBA_ADVENT_GRENADELAUNCHER_MG X2WeaponTemplate]
+FriendlyName="Enhanced Advent Acid Launcher"
+FriendlyNamePlural="Enhanced Advent Acid Launchers"
+BriefSummary="A madman's creation; the Advent Acid Launcher fires the same sorts of acid blobs that the Andromedon does. Unlike with an Andromedon's acid weapon system, this launcher cannot produce acid indefinitely and is limited to 3 charges per mission. Although it resembles a standard grenade launcher on the outside, its internals were designed for its own acid blob rounds only and cannot fire grenades. The launcher must cool down between shots."
+TacticalText="<Bullet/> Has improved range, radius, damage, shred and an extra charge compared to the standard variant. \n<Bullet/> Cannot launch grenades, and thus provides no range or radius bonus to them. \n<Bullet/> The Advent Acid Launcher deals pure acid damage, and as such will not destroy loot, is not resisted by abilities like Blast Padding, and won't attract Lost very quickly, but won't deal any damage at all to enemies immune to acid like Andromedons or Bio Division units. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="acid launcher"
+
+[ABBA_ADVENT_GRENADELAUNCHER_BM X2WeaponTemplate]
+FriendlyName="Master-crafted Advent Acid Launcher"
+FriendlyNamePlural="Master-crafted Advent Acid Launchers"
+BriefSummary="A madman's creation; the Advent Acid Launcher fires the same sorts of acid blobs that the Andromedon does. Unlike with an Andromedon's acid weapon system, this launcher cannot produce acid indefinitely and is limited to 4 charges per mission. Although it resembles a standard grenade launcher on the outside, its internals were designed for its own acid blob rounds only and cannot fire grenades. The launcher must cool down between shots."
+TacticalText="<Bullet/> Has improved range, radius, damage, shred and an extra charge compared to the Enhanced variant. \n<Bullet/> Cannot launch grenades, and thus provides no range or radius bonus to them. \n<Bullet/> The Advent Acid Launcher deals pure acid damage, and as such will not destroy loot, is not resisted by abilities like Blast Padding, and won't attract Lost very quickly, but won't deal any damage at all to enemies immune to acid like Andromedons or Bio Division units. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="acid launcher"
+
+[ABBA_ADVENT_PISTOL_CV X2WeaponTemplate]
+FriendlyName="Advent Persuader Pistol"
+FriendlyNamePlural="Advent Persuader Pistols"
+BriefSummary="Named after its widespread use among Advent officers for torturing information out of captured enemy non-combatants, the Advent Persuader pistol makes up for its low stopping power with excellent handling. It can be fired in close range without spending an action once a turn and cannot graze."
+TacticalText="<Bullet/> Uses the same range table as Autopistols and Shotguns do. \n<Bullet/> The Persuader is an excellent choice for softening up a target before following up with a primary weapon attack. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="pistol"
+
+[ABBA_ADVENT_PISTOL_MG X2WeaponTemplate]
+FriendlyName="Enhanced Advent Persuader Pistol"
+FriendlyNamePlural="Enhanced Advent Persuader Pistols"
+BriefSummary="Named after its widespread use among Advent officers for torturing information out of captured enemy non-combatants, the Advent Persuader pistol makes up for its low stopping power with excellent handling. It can be fired in close range without spending an action once a turn and cannot graze."
+TacticalText="<Bullet/> Uses the same range table as Autopistols and Shotguns do. \n<Bullet/> The Persuader is an excellent choice for softening up a target before following up with a primary weapon attack. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="pistol"
+
+[ABBA_ADVENT_PISTOL_BM X2WeaponTemplate]
+FriendlyName="Master-crafted Advent Persuader Pistol"
+FriendlyNamePlural="Master-crafted Advent Persuader Pistols"
+BriefSummary="Named after its widespread use among Advent officers for torturing information out of captured enemy non-combatants, the Advent Persuader pistol makes up for its low stopping power with excellent handling. It can be fired in close range without spending an action once a turn and cannot graze."
+TacticalText="<Bullet/> Uses the same range table as Autopistols and Shotguns do. \n<Bullet/> The Persuader is an excellent choice for softening up a target before following up with a primary weapon attack. \n<Bullet/> This appears to be some kind of test model. It lacks the usual security features found on the typical Advent weaponry, but isn't something we have the means to reverse engineer. We'll have to make do with what we find in the field."
+AbilityDescName="pistol"

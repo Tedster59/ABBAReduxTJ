@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Default" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Guid>8723e4f0-677b-41d7-ad52-a3bc4b0e3a06</Guid>
+    <Name>ABBACrateTJ</Name>
+    <Description>ABBACrateTJ</Description>
+    <SteamPublishID>0</SteamPublishID>
+    <AssemblyName>ABBACrateTJ</AssemblyName>
+    <RootNamespace>ABBACrateTJ</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="Config\XComABBA_Ability_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_AdventAssaultRifle_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_AdventBreakerRifle_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_AdventCannon_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_AdventCarbine_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_AdventGrenadeLauncher_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_AdventPistol_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_AdventScoutRifle_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_AdventShotgun_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_AdventSMG_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_LootEntries.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComAbilityToSlotReassignment.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComBayonet.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComEditor.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComEngine.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComGame.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComGameCore.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComGameData.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComLootCrates.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComLW_InfiltrationSettings.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComLW_Overhaul.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComTemplateEditor.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComUnderbarrel.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComWeaponSkinReplacer.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComWOTCOpenWeaponRestrictions.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Content\ABB_WeaponLoot.upk">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Content\NewAdventWeapons.upk">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\XcomGame.int">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="ReadMe.txt" />
+    <Content Include="Src\ABBACrateTJ\Classes\X2Ability_ABBA_CrateAbilities.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2DownloadableContentInfo_ABBACrateTJ.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Effect_ABBPsiInducerCharge.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Effect_ABBSmartOverwatch.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Effect_ABBSureShot.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Effect_HiddenReserves.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Item_ABBA_AdventAssaultRifle.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Item_ABBA_AdventBreakerRifle.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Item_ABBA_AdventCannon.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Item_ABBA_AdventCarbine.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Item_ABBA_AdventGrenadeLauncher.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Item_ABBA_AdventPistol.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Item_ABBA_AdventScoutRifle.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Item_ABBA_AdventShotgun.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Item_ABBA_AdventSMG.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2Item_ABBA_LootCrates.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBACrateTJ\Classes\X2StrategyElement_ABBA_LootCrateTechs.uc">
+      <SubType>Content</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Config" />
+    <Folder Include="Content" />
+    <Folder Include="Localization" />
+    <Folder Include="Src" />
+    <Folder Include="Src\ABBACrateTJ" />
+    <Folder Include="Src\ABBACrateTJ\Classes" />
+  </ItemGroup>
+  <Import Project="$(MSBuildLocalExtensionPath)\XCOM2.targets" />
+</Project>
