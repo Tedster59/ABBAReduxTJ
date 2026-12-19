@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Default" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Guid>b92142ab-5af1-4e43-a598-adfcc6b8766a</Guid>
+    <Name>ABBAReduxTJ</Name>
+    <Description>ABBAReduxTJ</Description>
+    <SteamPublishID>0</SteamPublishID>
+    <AssemblyName>ABBAReduxTJ</AssemblyName>
+    <RootNamespace>ABBAReduxTJ</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="Config\XComABBA_Ability_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_AssaultRifle_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_LMG_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_LootEntries.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_MiscWeapons_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_Pistol_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_Shotgun_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComABBA_SniperRifle_Options.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComAbilityToSlotReassignment.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComBayonet.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComEditor.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComEngine.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComGame.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComGameData_SoldierSkills.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComGameData_WeaponData.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComLW_InfiltrationSettings.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComLW_Overhaul.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComUnderbarrel.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComWeaponSkinReplacer.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Content\ABBAIcons.upk">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\XComGame.int">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="ReadMe.txt" />
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Ability_ABBA_Abilities.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2DownloadableContentInfo_ABBAReduxTJ.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Effect_ABBAntiMaterialCover.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Effect_ABBLunarEclipse.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Effect_ABBSMGAmbush.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Effect_ABBSolarEclipse.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Effect_ABBSprayAim.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Effect_ChangeHitResultForAttacker.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Item_ABBA_AssaultRifle.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Item_ABBA_LMG.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Item_ABBA_MiscWeapons.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Item_ABBA_Pistol.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Item_ABBA_Shotgun.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Item_ABBA_SniperRifle.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ABBAReduxTJ\Classes\X2Item_TriggerHappyPCS.uc">
+      <SubType>Content</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Config" />
+    <Folder Include="Content" />
+    <Folder Include="Localization" />
+    <Folder Include="Src" />
+    <Folder Include="Src\ABBAReduxTJ" />
+    <Folder Include="Src\ABBAReduxTJ\Classes" />
+  </ItemGroup>
+  <Import Project="$(MSBuildLocalExtensionPath)\XCOM2.targets" />
+</Project>

@@ -1,0 +1,409 @@
+[ABBA_ASSAULTRIFLE_CV X2WeaponTemplate]
+FriendlyName="Marauder Auto-Rifle"
+FriendlyNamePlural="Marauder Auto-Rifles"
+BriefSummary="A short-range rifle for soldiers who need to shoot and still have an action left."
+TacticalText="<Bullet/> Standard shots cost one action and do not end the turn.<br/><Bullet/> Uses the Bullpup range table.<br/>"
+AbilityDescName="auto-rifle"
+
+[ABBA_ASSAULTRIFLE_LASER X2WeaponTemplate]
+FriendlyName="Enhanced Laser Auto-Rifle"
+FriendlyNamePlural="Enhanced Laser Auto-Rifles"
+BriefSummary="A close-range auto-rifle that trades critical potential for accuracy and armor pierce."
+TacticalText="<Bullet/> Standard shots cost one action and do not end the turn.<br/><Bullet/> Ignores up to 4 armor. Uses the Bullpup range table.<br/>"
+AbilityDescName="auto-rifle"
+
+[ABBA_ASSAULTRIFLE_LASERM2 X2WeaponTemplate]
+FriendlyName="Master-crafted Laser Auto-Rifle"
+FriendlyNamePlural="Master-crafted Laser Auto-Rifles"
+BriefSummary="A close-range auto-rifle that trades critical potential for accuracy and armor pierce."
+TacticalText="<Bullet/> Standard shots cost one action and do not end the turn.<br/><Bullet/> Ignores up to 6 armor. Uses the Bullpup range table.<br/>"
+AbilityDescName="auto-rifle"
+
+[ABBA_ASSAULTRIFLE_PLASMA X2WeaponTemplate]
+FriendlyName="Prototype Plasma Breach Rifle"
+FriendlyNamePlural="Prototype Plasma Breach Rifles"
+BriefSummary="A low-damage support rifle that opens up armored enemies for the squad."
+TacticalText="<Bullet/> Weapon hits apply 3 Shred and 2 Rupture.<br/><Bullet/> Standard shots cost one action and do not end the turn.<br/>"
+AbilityDescName="breach rifle"
+
+[ABBA_ASSAULTRIFLE_PLASMAM2 X2WeaponTemplate]
+FriendlyName="Turbulent Plasma Breach Rifle"
+FriendlyNamePlural="Turbulent Plasma Breach Rifles"
+BriefSummary="A low-damage support rifle that opens up armored enemies for the squad."
+TacticalText="<Bullet/> Weapon hits apply 5 Shred and 3 Rupture.<br/><Bullet/> Standard shots cost one action and do not end the turn.<br/>"
+AbilityDescName="breach rifle"
+
+[ABBA_LMG_CV X2WeaponTemplate]
+FriendlyName="Light Machine Gun"
+FriendlyNamePlural="Light Machine Guns"
+BriefSummary="A light machine gun with a large magazine."
+TacticalText="<Bullet/> Standard shots require two actions.<br/><Bullet/> Spray costs one action and does not end the turn."
+AbilityDescName="LMG"
+
+[ABBA_LMG_LASER X2WeaponTemplate]
+FriendlyName="Enhanced Laser LMG"
+FriendlyNamePlural="Enhanced Laser LMGs"
+BriefSummary="A Laser light machine gun with a large magazine."
+TacticalText="<Bullet/> Standard shots require two actions.<br/><Bullet/> Spray costs one action and does not end the turn."
+AbilityDescName="LMG"
+
+[ABBA_LMG_LASERM2 X2WeaponTemplate]
+FriendlyName="Master-crafted Laser LMG"
+FriendlyNamePlural="Master-crafted Laser LMGs"
+BriefSummary="A Laser light machine gun with a large magazine."
+TacticalText="<Bullet/> Standard shots require two actions.<br/><Bullet/> Spray costs one action and does not end the turn."
+AbilityDescName="LMG"
+
+[ABBA_LMG_PLASMA X2WeaponTemplate]
+FriendlyName="Prototype Plasma HMG"
+FriendlyNamePlural="Prototype Plasma HMGs"
+BriefSummary="A heavy machine gun with a large magazine and Limited Squadsight."
+TacticalText="<Bullet/> Limited Squadsight lets the gunner fire at enemies spotted by the squad when there is a clear line of fire.<br/><Bullet/> Accuracy drops sharply more than 5 tiles beyond standard vision range.<br/><Bullet/> Applies 2 Shred. Standard shots require two actions."
+AbilityDescName="HMG"
+
+[ABBA_LMG_PLASMAM2 X2WeaponTemplate]
+FriendlyName="Turbulent Plasma HMG"
+FriendlyNamePlural="Turbulent Plasma HMGs"
+BriefSummary="A heavy machine gun with a large magazine and Limited Squadsight."
+TacticalText="<Bullet/> Limited Squadsight lets the gunner fire at enemies spotted by the squad when there is a clear line of fire.<br/><Bullet/> Accuracy drops sharply more than 5 tiles beyond standard vision range.<br/><Bullet/> Applies 3 Shred. Standard shots require two actions."
+AbilityDescName="HMG"
+
+[ABBA_SNIPERRIFLE_CV X2WeaponTemplate]
+FriendlyName="Anti-Material Rifle"
+FriendlyNamePlural="Anti-Material Rifles"
+BriefSummary="A sniper rifle with a one-round magazine and Cover Penetration."
+TacticalText="<Bullet/> Cover Penetration lets you shoot through cover with a damage penalty instead of an Aim penalty. Shots deal 25% less damage through low cover and 50% less through high cover.<br/><Bullet/> Standard shots require two actions."
+AbilityDescName="anti-material rifle"
+
+[ABBA_SNIPERRIFLE_LASER X2WeaponTemplate]
+FriendlyName="Enhanced Laser Auto-Sniper"
+FriendlyNamePlural="Enhanced Laser Auto-Snipers"
+BriefSummary="An auto-sniper with lower damage per shot, a larger magazine, and the Spray ability."
+TacticalText="<Bullet/> Spray costs one action and does not end the turn."
+AbilityDescName="auto-sniper rifle"
+
+[ABBA_SNIPERRIFLE_LASERM2 X2WeaponTemplate]
+FriendlyName="Master-Crafted Laser Auto-Sniper"
+FriendlyNamePlural="Master-Crafted Laser Auto-Snipers"
+BriefSummary="An auto-sniper with lower damage per shot, a larger magazine, and the Spray ability."
+TacticalText="<Bullet/> Spray costs one action and does not end the turn."
+AbilityDescName="auto-sniper rifle"
+
+[ABBA_SNIPERRIFLE_PLASMA X2WeaponTemplate]
+FriendlyName="Prototype Plasma Anti-Material Rifle"
+FriendlyNamePlural="Prototype Plasma Anti-Material Rifles"
+BriefSummary="A Plasma sniper rifle with a one-round magazine, Cover Penetration, and high critical damage."
+TacticalText="<Bullet/> Cover Penetration lets you shoot through cover with a damage penalty instead of an Aim penalty. Shots deal 25% less damage through low cover and 50% less through high cover.<br/><Bullet/> Weapon hits apply 2 Shred.<br/><Bullet/> Standard shots require two actions."
+AbilityDescName="anti-material rifle"
+
+[ABBA_SNIPERRIFLE_PLASMAM2 X2WeaponTemplate]
+FriendlyName="Turbulent Plasma Anti-Material Rifle"
+FriendlyNamePlural="Turbulent Plasma Anti-Material Rifles"
+BriefSummary="A Plasma sniper rifle with a one-round magazine, Cover Penetration, and high critical damage."
+TacticalText="<Bullet/> Cover Penetration lets you shoot through cover with a damage penalty instead of an Aim penalty. Shots deal 25% less damage through low cover and 50% less through high cover.<br/><Bullet/> Weapon hits apply 4 Shred.<br/><Bullet/> Standard shots require two actions."
+AbilityDescName="anti-material rifle"
+
+[ABBA_SHOTGUN_CV X2WeaponTemplate]
+FriendlyName="Coach Gun"
+FriendlyNamePlural="Coach Guns"
+BriefSummary="A primary sawed-off shotgun for close-range burst damage."
+TacticalText="<Bullet/> Uses an extremely unforgiving close-range table.<br/><Bullet/> Both Barrels spends two shells to deal double weapon damage.<br/><Bullet/> Single Reload loads one shell for one action without ending the turn.<br/>"
+AbilityDescName="shotgun"
+
+[ABBA_SHOTGUN_LASER X2WeaponTemplate]
+FriendlyName="Enhanced Laser Hunting Shotgun"
+FriendlyNamePlural="Enhanced Laser Hunting Shotguns"
+BriefSummary="An armor-piercing shotgun that can reload one shell at a time or refill its entire magazine."
+TacticalText="<Bullet/> Uses the more forgiving Bullpup range table.<br/><Bullet/> Single Reload loads one shell for one action without ending the turn.<br/><Bullet/> Full Reload fills the magazine for two actions and ends the turn.<br/>"
+AbilityDescName="shotgun"
+
+[ABBA_SHOTGUN_LASERM2 X2WeaponTemplate]
+FriendlyName="Master-Crafted Laser Hunting Shotgun"
+FriendlyNamePlural="Master-Crafted Laser Hunting Shotguns"
+BriefSummary="An armor-piercing shotgun that can reload one shell at a time or refill its entire magazine."
+TacticalText="<Bullet/> Uses the more forgiving Bullpup range table.<br/><Bullet/> Single Reload loads one shell for one action without ending the turn.<br/><Bullet/> Full Reload fills the magazine for two actions and ends the turn.<br/>"
+AbilityDescName="shotgun"
+
+[ABBA_SHOTGUN_PLASMA X2WeaponTemplate]
+FriendlyName="Prototype Plasma Coach Gun"
+FriendlyNamePlural="Prototype Plasma Coach Guns"
+BriefSummary="A primary sawed-off shotgun built for heavy close-range crits."
+TacticalText="<Bullet/> Uses an extremely unforgiving close-range table.<br/><Bullet/> Both Barrels spends two shells to deal double weapon damage.<br/><Bullet/> Single Reload loads one shell for one action without ending the turn.<br/>"
+AbilityDescName="shotgun"
+
+[ABBA_SHOTGUN_PLASMAM2 X2WeaponTemplate]
+FriendlyName="Turbulent Plasma Coach Gun"
+FriendlyNamePlural="Turbulent Plasma Coach Guns"
+BriefSummary="A primary sawed-off shotgun built for heavy close-range crits."
+TacticalText="<Bullet/> Uses an extremely unforgiving close-range table.<br/><Bullet/> Both Barrels spends two shells to deal double weapon damage.<br/><Bullet/> Single Reload loads one shell for one action without ending the turn.<br/>"
+AbilityDescName="shotgun"
+
+[ABBA_PISTOL_CV X2WeaponTemplate]
+FriendlyName="Semi-Auto Pistol"
+FriendlyNamePlural="Semi-Auto Pistols"
+BriefSummary="A semi-auto pistol that covers the wielder against nearby enemies."
+TacticalText="<Bullet/> Reflex Shot can fire at a nearby enemy that moves or attacks during the enemy turn.<br/><Bullet/> Easy Handling converts grazes into normal hits.<br/>"
+AbilityDescName="pistol"
+
+[ABBA_PISTOL_LASER X2WeaponTemplate]
+FriendlyName="Enhanced Laser Semi-Auto Pistol"
+FriendlyNamePlural="Enhanced Laser Semi-Auto Pistols"
+BriefSummary="A semi-auto pistol that covers the wielder against nearby enemies."
+TacticalText="<Bullet/> Reflex Shot can fire at a nearby enemy that moves or attacks during the enemy turn.<br/><Bullet/> Easy Handling converts grazes into normal hits.<br/>"
+AbilityDescName="pistol"
+
+[ABBA_PISTOL_LASERM2 X2WeaponTemplate]
+FriendlyName="Master-Crafted Laser Semi-Auto Pistol"
+FriendlyNamePlural="Master-Crafted Laser Semi-Auto Pistols"
+BriefSummary="A semi-auto pistol that covers the wielder against nearby enemies."
+TacticalText="<Bullet/> Reflex Shot can fire at a nearby enemy that moves or attacks during the enemy turn.<br/><Bullet/> Easy Handling converts grazes into normal hits.<br/>"
+AbilityDescName="pistol"
+
+[ABBA_PISTOL_PLASMA X2WeaponTemplate]
+FriendlyName="Prototype Plasma Wingman Pistol"
+FriendlyNamePlural="Prototype Plasma Wingman Pistols"
+BriefSummary="A pistol for finishing enemies that survive an ally's shot."
+TacticalText="<Bullet/> Hot Dog can follow up an ally's shot against a surviving enemy within 7 tiles.<br/><Bullet/> Easy Handling converts grazes into normal hits.<br/>"
+AbilityDescName="pistol"
+
+[ABBA_PISTOL_PLASMAM2 X2WeaponTemplate]
+FriendlyName="Turbulent Plasma Wingman Pistol"
+FriendlyNamePlural="Turbulent Plasma Wingman Pistols"
+BriefSummary="A pistol for finishing enemies that survive an ally's shot."
+TacticalText="<Bullet/> Hot Dog can follow up an ally's shot against a surviving enemy within 7 tiles.<br/><Bullet/> Easy Handling converts grazes into normal hits.<br/>"
+AbilityDescName="pistol"
+
+[ABBA_SMG_PLASMAM2 X2WeaponTemplate]
+FriendlyName="Turbulent Plasma Heavy SMG"
+FriendlyNamePlural="Turbulent Plasma Heavy SMGs"
+BriefSummary="A Heavy SMG that sacrifices the standard SMG's mobility bonuses for extra damage against enemies that cannot see the shooter."
+TacticalText="<Bullet/> Ambush adds damage while the shooter is concealed or when the target cannot see them.<br/><Bullet/> The Plasma model favors critical hits and Shred.<br/>"
+AbilityDescName="heavy SMG"
+
+[ABBA_SMG_LASERM2 X2WeaponTemplate]
+FriendlyName="Master-Crafted Laser Heavy SMG"
+FriendlyNamePlural="Master-Crafted Laser Heavy SMGs"
+BriefSummary="A Heavy SMG that sacrifices the standard SMG's mobility bonuses for the ability to re-enter concealment on a kill."
+TacticalText="<Bullet/> Killing an enemy with this weapon lets the shooter re-enter concealment.<br/><Bullet/> The Laser model favors accuracy and armor pierce.<br/>"
+AbilityDescName="heavy SMG"
+
+[ABBA_SPARKRIFLE_LASERM2 X2WeaponTemplate]
+FriendlyName="Master-Crafted Heavy Railgun"
+FriendlyNamePlural="Master-Crafted Heavy Railguns"
+BriefSummary="A single-shot SPARK railgun built to punch through heavy armor."
+TacticalText="<Bullet/> Ignores up to 8 armor. Easy Handling turns grazes into normal hits.<br/><Bullet/> Lock 'N Load restores ammo on a kill, allowing the SPARK to fire again without reloading when it has an action available."
+AbilityDescName="autocannon"
+
+[ABBA_BULLPUP_LASERM2 X2WeaponTemplate]
+FriendlyName="Kal-LX Bullpup"
+FriendlyNamePlural="Kal-LX Bullpups"
+BriefSummary="A Skirmisher bullpup that marks a target for the squad to focus down."
+TacticalText="<Bullet/> Damaging a surviving enemy applies Traitor's Brand.<br/><Bullet/> Attacks against branded enemies gain +50 to critical hit chance.<br/>"
+AbilityDescName="bullpup"
+
+[ABBA_VEKTORRIFLE_LASERM2 X2WeaponTemplate]
+FriendlyName="Eclipse Lance"
+FriendlyNamePlural="Eclipse Lances"
+BriefSummary="A Vektor rifle for following up on enemies the squad has marked or wounded."
+TacticalText="<Bullet/> Solar Eclipse adds damage against marked or holotargeted enemies.<br/><Bullet/> Lunar Eclipse adds damage against enemies at 50% HP or less. Both bonuses can apply to the same shot.<br/>"
+AbilityDescName="vektor rifle"
+
+[ABBA_AUTOPISTOL_LASERM2 X2WeaponTemplate]
+FriendlyName="Master-Crafted Laser Reprisal Pistol"
+FriendlyNamePlural="Master-Crafted Laser Reprisal Pistols"
+BriefSummary="A laser sidearm that retaliates when its wielder or their allies come under fire."
+TacticalText="<Bullet/> Avenger reacts to attacks directed at allies. Return Fire reacts to direct attacks against the wielder.<br/><Bullet/> Each perk can trigger once per turn and uses one round.<br/>"
+AbilityDescName="reprisal pistol"
+
+[ABBA_WRISTBLADE_LASERM2 X2PairedWeaponTemplate]
+FriendlyName="Master-Crafted Laser-Edged Ripjack"
+FriendlyNamePlural="Master-Crafted Laser-Edged Ripjacks"
+BriefSummary="A precision melee weapon with Body Harvest, a free finishing strike against wounded enemies with 3 HP or less."
+TacticalText="<Bullet/> Master-Crafted Laser-Edged melee weapons specialize in accuracy and consistent damage. Critical hits and overall damage potential are lower compared to Fusion melee weapons."
+AbilityDescName="ripjack"
+
+[ABBA_SWORD_CONVENTIONAL X2WeaponTemplate]
+FriendlyName="Alloy Sword"
+FriendlyNamePlural="Alloy Swords"
+BriefSummary="A marginal improvement to the standard sword in terms of damage; the Alloy Sword incorporates Alien Alloys for a deadlier blade. It does not have any additional status effects or abilities."
+TacticalText="<Bullet/> The Alloy Sword needs no corpses to construct, allowing our melee soldiers to keep up for a while longer if we aren't finding opportunities for full salvage missions."
+AbilityDescName="sword"
+
+[ABBA_SWORD_LASER X2WeaponTemplate]
+FriendlyName="Laser-Edged Sword"
+FriendlyNamePlural="Laser-Edged Swords"
+BriefSummary="A precision melee weapon with Body Harvest, a free finishing strike against wounded enemies with 3 HP or less."
+TacticalText="<Bullet/> Laser-Edged melee weapons specialize in accuracy and consistent damage. Critical hits and overall damage potential are lower compared to Arc melee weapons."
+AbilityDescName="sword"
+
+[ABBA_SWORD_PLASMA X2WeaponTemplate]
+FriendlyName="Plasma-Edged Sword"
+FriendlyNamePlural="Plasma-Edged Swords"
+BriefSummary="A Plasma-edged blade with Mutilate, a heavy slash that turns hits into critical hits and applies 1 Rupture."
+TacticalText="<Bullet/> Plasma-Edged melee weapons specialize in critical hits and damage potential. Accuracy and damage consistency are lower compared to Arc melee weapons."
+AbilityDescName="sword"
+
+[ABBA_SWORD_LASERM2 X2WeaponTemplate]
+FriendlyName="Master-Crafted Laser-Edged Sword"
+FriendlyNamePlural="Master-Crafted Laser-Edged Swords"
+BriefSummary="A precision melee weapon with Body Harvest, a free finishing strike against wounded enemies with 3 HP or less."
+TacticalText="<Bullet/> Master-Crafted Laser-Edged melee weapons specialize in accuracy and consistent damage. Critical hits and overall damage potential are lower compared to Fusion melee weapons."
+AbilityDescName="sword"
+
+[ABBSpray X2AbilityTemplate]
+LocFriendlyName="Spray"
+LocHelpText="Fire at -20 Aim for one action without ending the turn."
+LocLongDescription="Fire at -20 Aim for one action without ending the turn."
+LocPromotionPopupText="<Bullet/> Uses one round.<br/><Bullet/> The Trigger Happy PCS removes the Aim penalty if the weapon already has Spray."
+
+[ABBNonCannonSpray X2AbilityTemplate]
+LocFriendlyName="Spray"
+LocHelpText="Fire at -20 Aim for one action without ending the turn."
+LocLongDescription="Fire at -20 Aim for one action without ending the turn."
+LocPromotionPopupText="<Bullet/> Spray cannot headshot the Lost.<br/><Bullet/> It does not count as a standard shot for perks such as Hit and Run."
+
+[ABBTriggerHappy X2AbilityTemplate]
+LocFriendlyName="Trigger Happy"
+FriendlyName="Trigger Happy"
+LocFlyOverText="Trigger Happy"
+LocHelpText="Removes Spray's Aim penalty on your primary weapon."
+LocLongDescription="Removes the -20 Aim penalty from Spray when your primary weapon already has the ability."
+
+[ABBTriggerHappyBonus X2AbilityTemplate]
+LocFriendlyName="Trigger Happy"
+FriendlyName="Trigger Happy"
+LocFlyOverText="Trigger Happy"
+LocHelpText="Removes Spray's Aim penalty on your primary weapon."
+LocLongDescription="Removes the -20 Aim penalty from Spray when your primary weapon already has the ability."
+
+[ABBTriggerHappyPCS X2EquipmentTemplate]
+FriendlyName="PCS: Trigger Happy"
+FriendlyNamePlural="PCS: Trigger Happy"
+BriefSummary="Grants Spray to your primary weapon. Spray costs one action and does not end the turn, but has a -20 Aim penalty. If the weapon already has Spray, the PCS removes that penalty instead."
+
+[SingleReload X2AbilityTemplate]
+LocFriendlyName="Single Reload"
+LocHelpText="Reload a single round into your weapon."
+LocFlyOverText="Reloading"
+
+[FullReload X2AbilityTemplate]
+LocFriendlyName="Full Reload"
+LocHelpText="Completely reload your weapon. Takes two actions."
+LocFlyOverText="Reloading"
+
+[FullReloadCannon X2AbilityTemplate]
+LocFriendlyName="Reload"
+LocHelpText="Reload your weapon. Takes two actions."
+LocFlyOverText="Reloading"
+
+[ABBPistolCloseCombatSpecialist X2AbilityTemplate]
+LocFriendlyName="Reflex Shot"
+LocFlyOverText="Reflex Shot"
+LocHelpText="Once per turn, fire a reaction shot with your semi-auto pistol at any enemy who closes to within 7 tiles. Does not require Overwatch."
+LocLongDescription="Once per turn, fire a reaction shot with your semi-auto pistol at any enemy who closes to within 7 tiles. Does not require Overwatch."
+
+[ABBPistolCloseCombatSpecialistPassive X2AbilityTemplate]
+LocFriendlyName="Reflex Shot"
+LocFlyOverText="Reflex Shot"
+LocHelpText="Once per turn, fire a reaction shot with your semi-auto pistol at any enemy who closes to within 7 tiles. Does not require Overwatch."
+LocLongDescription="Once per turn, fire a reaction shot with your semi-auto pistol at any enemy who closes to within 7 tiles. Does not require Overwatch."
+
+[ABBMutilate X2AbilityTemplate]
+LocFriendlyName="Mutilate"
+LocFlyOverText="Mutilate"
+LocLongDescription="A ruthless slash attack that, if it hits, is guaranteed to be a critical hit on most enemies and deals 1 point of Rupture. Has a 5-turn cooldown, requires at least one action and ends the soldier's turn when used."
+LocHelpText="A ruthless slash attack that, if it hits, is guaranteed to be a critical hit on most enemies and deals 1 point of Rupture."
+LocPromotionPopupText="<Bullet/> Mutilate's critical hit chance bonus is +200%, meaning it will hit critically against any enemy other than ones that can't be critically hit at all. <br/> <Bullet/> This has the side effect of making all but the highest enemy dodge values useless, which even allows the attacker to break a Muton's guard and negate its counterattack. <br/> <Bullet/> Although the crit is all but guaranteed, Mutilate can still miss."
+
+[EasyHandling X2AbilityTemplate]
+LocFriendlyName="Easy Handling"
+LocFlyOverText="Easy Handling"
+LocLongDescription="All grazes with this weapon are automatically upgraded to normal hits."
+LocHelpText="All grazes with this weapon are automatically upgraded to normal hits."
+LocPromotionPopupText="<Bullet/> If a weapon with this ability is being wielded by a dual pistol user, the ability will only affect attacks by that specific weapon. Both weapons need to have this ability in order for it to apply to all of their dual wielding attacks."
+
+[ABBBodyHarvest X2AbilityTemplate]
+LocFriendlyName="Body Harvest"
+LocFlyOverText="Body Harvest"
+LocHelpText="A finishing move using your melee weapon that never misses and is a free action even when used with a dash move, but can only target damaged enemies on 3 or less HP. Has a 5-turn cooldown."
+LocLongDescription="A finishing move using your melee weapon that never misses and is a free action even when used with a dash move, but can only target damaged enemies on 3 or less HP. Has a 5-turn cooldown."
+LocPromotionPopupText="<Bullet/> This attack deals damage equal to your weapon damage. If the enemy has enough armor or other damage resistance, Body Harvest may not always result in a kill."
+
+[ABBBothBarrels X2AbilityTemplate]
+LocFriendlyName="Both Barrels"
+LocLongDescription="Fire both barrels of the Coach Gun at one target, dealing double weapon damage."
+LocHelpText="Spend two shells to fire both barrels at one target."
+LocFlyOverText="Both Barrels"
+LocPromotionPopupText="<Bullet/> Consumes 2 ammo.<br/><Bullet/> Uses one action.<br/>"
+
+[ABBAntiMaterialCover X2AbilityTemplate]
+LocFriendlyName="Cover Penetration"
+LocLongDescription="This rifle offsets the target's cover defense bonus to aim. Damage is reduced by 25% against low cover and 50% against high cover."
+LocHelpText="Cover reduces this rifle's damage instead of its aim."
+LocFlyOverText="Cover Penetration"
+
+[ABBPistolDogpile X2AbilityTemplate]
+LocFriendlyName="Hot Dog"
+LocLongDescription="Once per turn, when an ally attacks an enemy within 7 tile(s) of you, automatically follow up on the attack with a pistol shot."
+LocHelpText="Once per turn, when an ally attacks an enemy within 7 tile(s) of you, automatically follow up on the attack with a pistol shot."
+LocFlyOverText="Hot Dog"
+
+[ABBLunarEclipse X2AbilityTemplate]
+LocFriendlyName="Lunar Eclipse"
+LocLongDescription="The Eclipse Lance deals bonus damage to enemies at or below half health."
+LocHelpText="The Eclipse Lance deals bonus damage to enemies at or below half health."
+LocFlyOverText="Lunar Eclipse"
+
+[ABBSolarEclipse X2AbilityTemplate]
+LocFriendlyName="Solar Eclipse"
+LocLongDescription="The Eclipse Lance deals bonus damage to enemies that are marked or holotargeted."
+LocHelpText="The Eclipse Lance deals bonus damage to enemies that are marked or holotargeted."
+LocFlyOverText="Solar Eclipse"
+
+[ABBTraitorsBrand X2AbilityTemplate]
+LocFriendlyName="Traitor's Brand"
+LocLongDescription="Damaging a surviving enemy with the Kal-LX Bullpup brands it until the shooter's next turn. Attacks against it gain +50 critical chance."
+LocHelpText="Bullpup damage brands an enemy, increasing critical chance against it by 50."
+LocFlyOverText="Traitor's Brand"
+
+[ABBSMGAmbush X2AbilityTemplate]
+LocFriendlyName="Ambush"
+LocLongDescription="The Heavy SMG deals bonus damage while the shooter is concealed or the target cannot see the shooter."
+LocHelpText="Deal bonus damage while concealed or against enemies that cannot see you."
+LocFlyOverText="Ambush"
+
+[ABBMarauder X2AbilityTemplate]
+LocFriendlyName="Marauder"
+LocHelpText="Standard shots do not end the soldier's turn."
+LocLongDescription="Standard shots do not end the soldier's turn."
+
+[ABBPistolAvenger X2AbilityTemplate]
+LocFriendlyName="Avenger"
+LocHelpText="Once per turn, fire back at an enemy that attacks an ally during the enemy turn."
+LocLongDescription="Once per turn, retaliate with this pistol against a visible enemy after it takes a qualifying offensive action against an ally during the enemy turn."
+LocFlyOverText="Avenger"
+
+[ABBPistolAvenger_Attack X2AbilityTemplate]
+LocFriendlyName="Avenger"
+LocFlyOverText="Avenger"
+
+[ABBPistolReturnFire X2AbilityTemplate]
+LocFriendlyName="Return Fire"
+LocHelpText="Once per turn, fire back with this pistol when an enemy directly targets you on its turn."
+LocLongDescription="Once per turn, fire back with this pistol when an enemy directly targets you on its turn."
+LocFlyOverText="Return Fire"
+
+[ABBPistolReturnFire_Attack X2AbilityTemplate]
+LocFriendlyName="Return Fire"
+LocFlyOverText="Return Fire"
+
+[ABBAssassin X2AbilityTemplate]
+LocFriendlyName="Assassin"
+LocHelpText="Once per turn, a kill with this weapon lets you re-enter concealment."
+LocLongDescription="Once per turn, a kill with this weapon lets you re-enter concealment if you can conceal."
+LocPromotionPopupText="<Bullet/> Requires this weapon in the primary slot.<br/><Bullet/> Normal concealment restrictions apply."
+LocFlyOverText="Assassin"
+
+[ABBAssassinTrigger X2AbilityTemplate]
+LocFriendlyName="Assassin"
+LocFlyOverText="Assassin"
