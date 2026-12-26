@@ -3,15 +3,15 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # XCOM ModBuddy Solution File, Format Version 11.00
 VisualStudioVersion = 12.0.21005.1
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{5DAE07AF-E217-45C1-8DE7-FF99D6011E8A}") = "ABBACrateTJ", "ABBACrateTJ\ABBACrateTJ.x2proj", "{88F4A0E7-F2CC-4547-BD85-CB16C6C9D72D}"
+Project("{5DAE07AF-E217-45C1-8DE7-FF99D6011E8A}") = "ABBACrateTJ", "ABBACrateTJ\ABBACrateTJ.x2proj", "{80070EDA-86A2-4B29-828F-5778F792B004}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Default|XCOM 2 = Default|XCOM 2
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{88F4A0E7-F2CC-4547-BD85-CB16C6C9D72D}.Default|XCOM 2.ActiveCfg = Default|XCOM 2
-		{88F4A0E7-F2CC-4547-BD85-CB16C6C9D72D}.Default|XCOM 2.Build.0 = Default|XCOM 2
+		{80070EDA-86A2-4B29-828F-5778F792B004}.Default|XCOM 2.ActiveCfg = Default|XCOM 2
+		{80070EDA-86A2-4B29-828F-5778F792B004}.Default|XCOM 2.Build.0 = Default|XCOM 2
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
