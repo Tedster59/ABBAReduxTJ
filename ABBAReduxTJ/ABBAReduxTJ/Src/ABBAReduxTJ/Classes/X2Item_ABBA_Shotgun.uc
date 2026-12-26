@@ -1,7 +1,7 @@
 class X2Item_ABBA_Shotgun extends X2Item_DefaultWeapons config(ABBA_Shotgun_Options);
 
-// Variables from config - GameData_WeaponData.ini
-// ***** Damage arrays for attack actions  *****
+//ï¿½Variablesï¿½fromï¿½configï¿½-ï¿½GameData_WeaponData.ini
+//ï¿½*****ï¿½Damageï¿½arraysï¿½forï¿½attackï¿½actionsï¿½ï¿½*****
 
 var config WeaponDamageValue ABBA_SHOTGUN_CONVENTIONAL_BASEDAMAGE;
 var config WeaponDamageValue ABBA_SHOTGUN_LASER_BASEDAMAGE;
@@ -12,7 +12,7 @@ var config WeaponDamageValue ABBA_SHOTGUN_PLASMAM2_BASEDAMAGE;
 var config array<int> ABBA_SHOTGUN_RANGE;
 var config array<int> ABBA_COACHGUN_RANGE;
 
-// ***** Core properties and variables for weapons *****
+//ï¿½*****ï¿½Core properties and variablesï¿½forï¿½weaponsï¿½*****
 var config int ABBA_SHOTGUN_CONVENTIONAL_AIM;
 var config int ABBA_SHOTGUN_CONVENTIONAL_CRITCHANCE;
 var config int ABBA_SHOTGUN_CONVENTIONAL_ICLIPSIZE;
@@ -231,7 +231,7 @@ static function X2DataTemplate CreateTemplate_ABBA_SHOTGUN_Plasma()
 	Template.EquipSound = "Magnetic_Weapon_Equip";
 	Template.Tier = 3;
 
-	Template.RangeAccuracy = default.ABBA_SHOTGUN_RANGE;
+	Template.RangeAccuracy = default.ABBA_COACHGUN_RANGE;
 	Template.BaseDamage = default.ABBA_SHOTGUN_PLASMA_BASEDAMAGE;
 	Template.Aim = default.ABBA_SHOTGUN_PLASMA_AIM;
 	Template.CritChance = default.ABBA_SHOTGUN_PLASMA_CRITCHANCE;
@@ -385,7 +385,7 @@ static function X2DataTemplate CreateTemplate_ABBA_SHOTGUN_PlasmaM2()
 	Template.EquipSound = "Beam_Weapon_Equip";
 	Template.Tier = 5;
 
-	Template.RangeAccuracy = default.ABBA_SHOTGUN_RANGE;
+	Template.RangeAccuracy = default.ABBA_COACHGUN_RANGE;
 	Template.BaseDamage = default.ABBA_SHOTGUN_PLASMAM2_BASEDAMAGE;
 	Template.Aim = default.ABBA_SHOTGUN_PLASMAM2_AIM;
 	Template.CritChance = default.ABBA_SHOTGUN_PLASMAM2_CRITCHANCE;
