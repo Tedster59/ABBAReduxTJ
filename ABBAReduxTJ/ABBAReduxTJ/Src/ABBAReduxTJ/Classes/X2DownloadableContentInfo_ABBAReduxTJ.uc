@@ -153,3 +153,91 @@ static function bool CanWeaponApplyUpgrade(XComGameState_Item WeaponState, X2Wea
 	}
 	return true;
 }
+
+//---------------------------------------------------------------------------------------
+//-------------------------------- DEBUG CONSOLE COMMANDS -------------------------------
+//---------------------------------------------------------------------------------------
+
+/// <summary>
+/// Console command: AddAllABBAItems [Quantity]
+/// Adds every item created by ABBAReduxTJ and ABBACrateTJ to the XCOM HQ inventory. Strategy layer only.
+/// Items are found by the package that created them, so new items are included automatically.
+/// </summary>
+exec function AddAllABBAItems(optional int Quantity = 1)
+{
+	local X2DataTemplate DataTemplate;
+	local X2ItemTemplate ItemTemplate;
+	local XComGameState NewGameState;
+	local XComGameState_HeadquartersXCom XComHQ;
+	local XComGameState_Item ItemState;
+	local int NumAdded, NumSkipped;
+
+	if (`HQGAME == none)
+	{
+		class'Helpers'.static.OutputMsg("AddAllABBAItems: only works on the strategy layer.");
+		return;
+	}
+
+	if (Quantity < 1)
+	{
+		class'Helpers'.static.OutputMsg("AddAllABBAItems: Quantity must be at least 1.");
+		return;
+	}
+
+	NewGameState = class'XComGameStateContext_ChangeContainer'.static.CreateChangeState("CHEAT: AddAllABBAItems");
+	XComHQ = `XCOMHQ;
+	XComHQ = XComGameState_HeadquartersXCom(NewGameState.ModifyStateObject(class'XComGameState_HeadquartersXCom', XComHQ.ObjectID));
+
+	foreach class'X2ItemTemplateManager'.static.GetItemTemplateManager().IterateTemplates(DataTemplate, none)
+	{
+		ItemTemplate = X2ItemTemplate(DataTemplate);
+		if (ItemTemplate == none || !IsABBATemplate(ItemTemplate))
+		{
+			continue;
+		}
+
+		if (ItemTemplate.bInfiniteItem)
+		{
+			// PutItemInInventory() discards infinite items, so add them directly. They will be missing
+			// if the campaign was started before the mod was installed.
+			if (XComHQ.HasItem(ItemTemplate))
+			{
+				NumSkipped++;
+				continue;
+			}
+			ItemState = ItemTemplate.CreateInstanceFromTemplate(NewGameState);
+			XComHQ.AddItemToHQInventory(ItemState);
+		}
+		else
+		{
+			ItemState = ItemTemplate.CreateInstanceFromTemplate(NewGameState);
+			ItemState.Quantity = Quantity;
+			XComHQ.PutItemInInventory(NewGameState, ItemState);
+		}
+
+		`log("AddAllABBAItems: added" @ ItemTemplate.DataName,, 'ABBAReduxTJ');
+		NumAdded++;
+	}
+
+	if (NumAdded > 0)
+	{
+		`XCOMGAME.GameRuleset.SubmitGameState(NewGameState);
+	}
+	else
+	{
+		`XCOMHISTORY.CleanupPendingGameState(NewGameState);
+	}
+
+	class'Helpers'.static.OutputMsg("AddAllABBAItems: added" @ NumAdded @ "items," @ NumSkipped @ "infinite items already owned.");
+}
+
+static private function bool IsABBATemplate(X2ItemTemplate ItemTemplate)
+{
+	local string ClassPath;
+
+	// e.g. "ABBAReduxTJ.X2Item_ABBA_LMG"
+	ClassPath = PathName(ItemTemplate.ClassThatCreatedUs);
+
+	return Left(ClassPath, Len("ABBAReduxTJ.")) ~= "ABBAReduxTJ."
+		|| Left(ClassPath, Len("ABBACrateTJ.")) ~= "ABBACrateTJ.";
+}
