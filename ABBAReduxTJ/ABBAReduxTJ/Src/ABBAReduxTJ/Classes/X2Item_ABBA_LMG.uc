@@ -107,7 +107,7 @@ static function X2DataTemplate CreateTemplate_ABBA_LMG_CV()
 	
 	Template.Abilities.AddItem('SniperStandardFire');
 	Template.Abilities.AddItem('ABBSpray');
-	Template.Abilities.AddItem('SniperRifleOverwatch');
+	Template.Abilities.AddItem('Overwatch');
 	Template.Abilities.AddItem('OverwatchShot');
 	Template.Abilities.AddItem('HotLoadAmmo');
 	Template.Abilities.AddItem('FullReloadCannon');
@@ -159,7 +159,7 @@ static function X2DataTemplate CreateTemplate_ABBA_LMG_LASER()
 	
 	Template.Abilities.AddItem('SniperStandardFire');
 	Template.Abilities.AddItem('ABBSpray');
-	Template.Abilities.AddItem('SniperRifleOverwatch');
+	Template.Abilities.AddItem('Overwatch');
 	Template.Abilities.AddItem('OverwatchShot');
 	Template.Abilities.AddItem('HotLoadAmmo');
 	Template.Abilities.AddItem('FullReloadCannon');
@@ -227,7 +227,7 @@ static function X2DataTemplate CreateTemplate_ABBA_LMG_PLASMA()
 	Template.InventorySlot = eInvSlot_PrimaryWeapon;
 	
 	Template.Abilities.AddItem('SniperStandardFire');
-	Template.Abilities.AddItem('SniperRifleOverwatch');
+	Template.Abilities.AddItem('Overwatch');
 	Template.Abilities.AddItem('OverwatchShot');
 	Template.Abilities.AddItem('HotLoadAmmo');
 	Template.Abilities.AddItem('FullReloadCannon');
@@ -293,7 +293,7 @@ static function X2DataTemplate CreateTemplate_ABBA_LMG_LASERM2()
 	
 	Template.Abilities.AddItem('SniperStandardFire');
 	Template.Abilities.AddItem('ABBSpray');
-	Template.Abilities.AddItem('SniperRifleOverwatch');
+	Template.Abilities.AddItem('Overwatch');
 	Template.Abilities.AddItem('OverwatchShot');
 	Template.Abilities.AddItem('HotLoadAmmo');
 	Template.Abilities.AddItem('FullReloadCannon');
@@ -360,7 +360,7 @@ static function X2DataTemplate CreateTemplate_ABBA_LMG_PLASMAM2()
 	Template.InventorySlot = eInvSlot_PrimaryWeapon;
 	
 	Template.Abilities.AddItem('SniperStandardFire');
-	Template.Abilities.AddItem('SniperRifleOverwatch');
+	Template.Abilities.AddItem('Overwatch');
 	Template.Abilities.AddItem('OverwatchShot');
 	Template.Abilities.AddItem('HotLoadAmmo');
 	Template.Abilities.AddItem('FullReloadCannon');
