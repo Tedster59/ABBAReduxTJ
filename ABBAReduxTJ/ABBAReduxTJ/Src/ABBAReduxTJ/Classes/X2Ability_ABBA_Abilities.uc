@@ -355,7 +355,6 @@ static function X2AbilityTemplate AddFullReloadCannonAbility()
 	local X2Condition_AbilitySourceWeapon   WeaponCondition;
 	local X2AbilityTrigger_PlayerInput      InputTrigger;
 	local array<name>                       SkipExclusions;
-	local X2Condition_UnitInventory			InventoryCondition;
 
 	`CREATE_X2ABILITY_TEMPLATE(Template, 'FullReloadCannon');
 	
@@ -378,11 +377,6 @@ static function X2AbilityTemplate AddFullReloadCannonAbility()
 
 	InputTrigger = new class'X2AbilityTrigger_PlayerInput';
 	Template.AbilityTriggers.AddItem(InputTrigger);
-
-	InventoryCondition = new class'X2Condition_UnitInventory';
-	InventoryCondition.RelevantSlot=eInvSlot_PrimaryWeapon;
-	InventoryCondition.RequireWeaponCategory = 'cannon';
-	Template.AbilityShooterConditions.AddItem(InventoryCondition);
 
 	Template.AbilityToHitCalc = default.DeadEye;
 	

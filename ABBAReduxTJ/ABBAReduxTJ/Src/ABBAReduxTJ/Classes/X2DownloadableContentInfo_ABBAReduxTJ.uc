@@ -3,6 +3,7 @@ class X2DownloadableContentInfo_ABBAReduxTJ extends X2DownloadableContentInfo co
 var config(ABBA_LMG_Options) array<name> DisallowedLMGWeaponUpgradeNames;
 var config(ABBA_Shotgun_Options) array<name> DisallowedHuntingShotgunWeaponUpgradeNames;
 var config(ABBA_SniperRifle_Options) array<name> DisallowedAutoSniperRifleWeaponUpgradeNames;
+var config(ABBA_SniperRifle_Options) array<name> DisallowedLaserSniperRifleWeaponUpgradeNames;
 
 var config array<LootTable> LootTables, LootEntry;
 /// <summary>
@@ -103,6 +104,7 @@ static function bool CanWeaponApplyUpgrade(XComGameState_Item WeaponState, X2Wea
 	local name DisallowedLMGUpgradeName;
 	local name DisallowedHuntingShotgunUpgradeName;
 	local name DisallowedAutoSniperRifleUpgradeName;
+	local name DisallowedLaserSniperRifleUpgradeName;
 
 	switch (WeaponState.GetMyTemplateName())
 	{
@@ -135,13 +137,22 @@ static function bool CanWeaponApplyUpgrade(XComGameState_Item WeaponState, X2Wea
 			return true;
 
 		case 'ABBA_SNIPERRIFLE_CV':
-		//case 'ABBA_SNIPERRIFLE_LASER':
 		case 'ABBA_SNIPERRIFLE_PLASMA':
-		//case 'ABBA_SNIPERRIFLE_LASERM2':
 		case 'ABBA_SNIPERRIFLE_PLASMAM2':
 			foreach default.DisallowedAutoSniperRifleWeaponUpgradeNames(DisallowedAutoSniperRifleUpgradeName)
 			{
 				if (InStr(UpgradeTemplate.DataName, DisallowedAutoSniperRifleUpgradeName) > INDEX_NONE)
+				{
+					return false;
+				}
+			}
+			return true;
+
+		case 'ABBA_SNIPERRIFLE_LASER':
+		case 'ABBA_SNIPERRIFLE_LASERM2':
+			foreach default.DisallowedLaserSniperRifleWeaponUpgradeNames(DisallowedLaserSniperRifleUpgradeName)
+			{
+				if (InStr(UpgradeTemplate.DataName, DisallowedLaserSniperRifleUpgradeName) > INDEX_NONE)
 				{
 					return false;
 				}
