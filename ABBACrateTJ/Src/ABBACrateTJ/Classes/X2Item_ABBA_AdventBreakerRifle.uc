@@ -51,11 +51,11 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_BreakerRifle_Conventio
 
 	Template.ItemCat = 'weapon';
 	Template.WeaponCat = 'vektor_rifle';
-	Template.WeaponTech = 'conventional';
+	Template.WeaponTech = default.ABBA_ADVENT_BREAKERRIFLE_CONVENTIONAL_TECHTIER;
 	Template.strImage = "img:///NewAdventWeapons.UI_AdvSniperRifle";
 	Template.EquipSound = "Conventional_Weapon_Equip";
-	Template.Tier = 0;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.Tier = 2;
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_ADVENT_BREAKERRIFLE_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_BREAKERRIFLE_CONVENTIONAL_BASEDAMAGE;
@@ -112,11 +112,11 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_BreakerRifle_Magnetic(
 
 	Template.ItemCat = 'weapon';
 	Template.WeaponCat = 'vektor_rifle';
-	Template.WeaponTech = 'magnetic';
+	Template.WeaponTech = default.ABBA_ADVENT_BREAKERRIFLE_MAGNETIC_TECHTIER;
 	Template.strImage = "img:///NewAdventWeapons.UI_AdvSniperRifle";
 	Template.EquipSound = "Magnetic_Weapon_Equip";
-	Template.Tier = 3;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.Tier = 4;
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_ADVENT_BREAKERRIFLE_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_BREAKERRIFLE_MAGNETIC_BASEDAMAGE;
@@ -173,11 +173,11 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_BreakerRifle_Beam()
 
 	Template.ItemCat = 'weapon';
 	Template.WeaponCat = 'vektor_rifle';
-	Template.WeaponTech = 'beam';
+	Template.WeaponTech = default.ABBA_ADVENT_BREAKERRIFLE_BEAM_TECHTIER;
 	Template.strImage = "img:///NewAdventWeapons.UI_AdvSniperRifle";
 	Template.EquipSound = "Beam_Weapon_Equip";
 	Template.Tier = 5;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_ADVENT_BREAKERRIFLE_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_BREAKERRIFLE_BEAM_BASEDAMAGE;

@@ -7,6 +7,7 @@
     <SteamPublishID>0</SteamPublishID>
     <AssemblyName>ABBAReduxTJ</AssemblyName>
     <RootNamespace>ABBAReduxTJ</RootNamespace>
+    <ProjectGuid>{33cbefb0-5c25-4921-bac6-57a6c18a8b07}</ProjectGuid>
   </PropertyGroup>
   <ItemGroup>
     <Content Include="Config\XComABBA_Ability_Options.ini">
@@ -46,6 +47,9 @@
       <SubType>Content</SubType>
     </Content>
     <Content Include="Config\XComGame.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComGameCore.ini">
       <SubType>Content</SubType>
     </Content>
     <Content Include="Config\XComGameData_SoldierSkills.ini">

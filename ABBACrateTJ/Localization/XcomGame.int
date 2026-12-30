@@ -22,6 +22,18 @@ LocFlyOverText="Reloading"
 LocHelpText="Fill the magazine for two actions. Ends the turn."
 LocLongDescription="Fill the magazine for two actions. Ends the turn."
 
+[SingleReload_Crate X2AbilityTemplate]
+LocFriendlyName="Single Reload"
+LocFlyOverText="Reloading"
+LocHelpText="Reload a single round into your weapon."
+LocLongDescription="Reload a single round into your weapon."
+
+[FullReload_Crate X2AbilityTemplate]
+LocFriendlyName="Full Reload"
+LocFlyOverText="Reloading"
+LocHelpText="Completely reload your weapon. Takes two actions."
+LocLongDescription="Completely reload your weapon. Takes two actions."
+
 [ABBSureShot X2AbilityTemplate]
 LocFriendlyName="Sure Shot"
 LocFlyOverText="Sure Shot"

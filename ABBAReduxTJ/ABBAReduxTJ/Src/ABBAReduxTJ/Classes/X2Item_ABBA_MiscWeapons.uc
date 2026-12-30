@@ -269,7 +269,7 @@ static function X2DataTemplate CreateTemplate_ABBA_SMG_LASERM2()
 	Template.iSoundRange = default.ABBA_SMG_LASERM2_ISOUNDRANGE;
 	Template.iEnvironmentDamage = default.ABBA_SMG_LASERM2_IENVIRONMENTDAMAGE;
 
-	Template.NumUpgradeSlots = default.ABBA_SMG_PLASMAM2_UPGRADESLOTS;
+	Template.NumUpgradeSlots = default.ABBA_SMG_LASERM2_UPGRADESLOTS;
 
 	Template.InventorySlot = eInvSlot_PrimaryWeapon;
 	Template.Abilities.AddItem('StandardShot');

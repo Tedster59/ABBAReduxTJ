@@ -23,7 +23,7 @@ static function X2DataTemplate CreateTemplate_ABBA_Advent_GrenadeLauncher_CV()
 
 	Template.ItemCat = 'weapon';
 	Template.WeaponCat = 'ABBAacidbloblauncher';
-	Template.WeaponTech = 'conventional';
+	Template.WeaponTech = 'laser_lw';
 	Template.strImage = "img:///NewAdventWeapons.UI_AdvGrenadeLauncher";
 	Template.EquipSound = "Secondary_Weapon_Equip_Conventional";
 
@@ -35,7 +35,7 @@ static function X2DataTemplate CreateTemplate_ABBA_Advent_GrenadeLauncher_CV()
 	Template.iClipSize = 2;
 	Template.Tier = 2;
 	Template.NumUpgradeSlots = 0;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 	Template.BaseDamage = default.ABBA_ADVENT_GRENADELAUNCHER_CONVENTIONAL_BASEDAMAGE;
 
 	Template.GameArchetype = "NewAdventWeapons.WP_GrenadeLauncher_MG_Advent";
@@ -63,7 +63,7 @@ static function X2DataTemplate CreateTemplate_ABBA_Advent_GrenadeLauncher_MG()
 
 	Template.ItemCat = 'weapon';
 	Template.WeaponCat = 'ABBAacidbloblauncher';
-	Template.WeaponTech = 'magnetic';
+	Template.WeaponTech = 'coilgun_lw';
 	Template.strImage = "img:///NewAdventWeapons.UI_AdvGrenadeLauncher";
 	Template.EquipSound = "Secondary_Weapon_Equip_Magnetic";
 
@@ -75,7 +75,7 @@ static function X2DataTemplate CreateTemplate_ABBA_Advent_GrenadeLauncher_MG()
 	Template.iClipSize = 3;
 	Template.Tier = 4;
 	Template.NumUpgradeSlots = 0;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 	Template.BaseDamage = default.ABBA_ADVENT_GRENADELAUNCHER_MAGNETIC_BASEDAMAGE;
 
 	Template.GameArchetype = "NewAdventWeapons.WP_GrenadeLauncher_MG_Advent";
@@ -115,7 +115,7 @@ static function X2DataTemplate CreateTemplate_ABBA_Advent_GrenadeLauncher_BM()
 	Template.iClipSize = 4;
 	Template.Tier = 5;
 	Template.NumUpgradeSlots = 0;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 	Template.BaseDamage = default.ABBA_ADVENT_GRENADELAUNCHER_BEAM_BASEDAMAGE;
 
 	Template.GameArchetype = "NewAdventWeapons.WP_GrenadeLauncher_MG_Advent";

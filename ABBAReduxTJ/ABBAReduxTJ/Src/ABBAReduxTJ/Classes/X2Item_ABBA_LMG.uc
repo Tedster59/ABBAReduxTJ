@@ -211,7 +211,6 @@ static function X2DataTemplate CreateTemplate_ABBA_LMG_PLASMA()
 	Template.strImage = "img:///UILibrary_TLE_Common.TLE_Cannon_Plasma_Base";
 	Template.EquipSound = "Magnetic_Weapon_Equip";
 	Template.Tier = 3;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_HMG_RANGE;
 	Template.BaseDamage = default.ABBA_LMG_PLASMA_BASEDAMAGE;
@@ -344,7 +343,6 @@ static function X2DataTemplate CreateTemplate_ABBA_LMG_PLASMAM2()
 	Template.strImage = "img:///UILibrary_TLE_Common.TLE_Cannon_Plasma_Base";
 	Template.EquipSound = "Beam_Weapon_Equip";
 	Template.Tier = 3;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_HMG_RANGE;
 	Template.BaseDamage = default.ABBA_LMG_PLASMAM2_BASEDAMAGE;

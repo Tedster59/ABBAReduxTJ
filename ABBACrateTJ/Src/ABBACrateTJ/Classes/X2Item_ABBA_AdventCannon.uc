@@ -51,11 +51,11 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_Cannon_CV()
 
 	Template.ItemCat = 'weapon';
 	Template.WeaponCat = 'cannon';
-	Template.WeaponTech = 'conventional';
+	Template.WeaponTech = default.ABBA_ADVENT_CANNON_CONVENTIONAL_TECHTIER;
 	Template.strImage = "img:///UILibrary_Common.AlienWeapons.AdventMecGun";
 	Template.EquipSound = "Conventional_Weapon_Equip";
-	Template.Tier = 0;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.Tier = 2;
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_ADVENT_CANNON_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_CANNON_CONVENTIONAL_BASEDAMAGE;
@@ -106,11 +106,11 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_Cannon_MG()
 
 	Template.ItemCat = 'weapon';
 	Template.WeaponCat = 'cannon';
-	Template.WeaponTech = 'magnetic';
+	Template.WeaponTech = default.ABBA_ADVENT_CANNON_MAGNETIC_TECHTIER;
 	Template.strImage = "img:///UILibrary_Common.AlienWeapons.AdventMecGun";
 	Template.EquipSound = "Conventional_Weapon_Equip";
-	Template.Tier = 3;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.Tier = 4;
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_ADVENT_CANNON_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_CANNON_MAGNETIC_BASEDAMAGE;
@@ -161,11 +161,11 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_Cannon_BM()
 
 	Template.ItemCat = 'weapon';
 	Template.WeaponCat = 'cannon';
-	Template.WeaponTech = 'beam';
+	Template.WeaponTech = default.ABBA_ADVENT_CANNON_BEAM_TECHTIER;
 	Template.strImage = "img:///UILibrary_Common.AlienWeapons.AdventMecGun";
 	Template.EquipSound = "Conventional_Weapon_Equip";
 	Template.Tier = 5;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_ADVENT_CANNON_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_CANNON_BEAM_BASEDAMAGE;

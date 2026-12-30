@@ -256,6 +256,11 @@ LocHelpText="Fire at -20 Aim for one action without ending the turn."
 LocLongDescription="Fire at -20 Aim for one action without ending the turn."
 LocPromotionPopupText="<Bullet/> Uses one round.<br/><Bullet/> The Trigger Happy PCS removes the Aim penalty if the weapon already has Spray."
 
+[ABBSprayAim X2AbilityTemplate]
+LocFriendlyName="Spray"
+LocHelpText="Spray shots have a -20 Aim penalty."
+LocLongDescription="Spray shots have a -20 Aim penalty."
+
 [ABBNonCannonSpray X2AbilityTemplate]
 LocFriendlyName="Spray"
 LocHelpText="Fire at -20 Aim for one action without ending the turn."

@@ -1,4 +1,4 @@
-class X2DownloadableContentInfo_ABBAReduxTJ extends X2DownloadableContentInfo config(GameData_SoldierSkills);
+class X2DownloadableContentInfo_ABBAReduxTJ extends X2DownloadableContentInfo config(ABBA_LootEntries);
 
 var config(ABBA_LMG_Options) array<name> DisallowedLMGWeaponUpgradeNames;
 var config(ABBA_Shotgun_Options) array<name> DisallowedHuntingShotgunWeaponUpgradeNames;
@@ -34,7 +34,7 @@ static function FinalizeUnitAbilitiesForInit(XComGameState_Unit UnitState, out a
     local int Index;
 
     ItemState = UnitState.GetItemInSlot(eInvSlot_CombatSim);
-    if (ItemState.GetMyTemplateName() == 'ABBTriggerHappyPCS')
+    if (ItemState != none && ItemState.GetMyTemplateName() == 'ABBTriggerHappyPCS')
     {
         AbilityMgr = class'X2AbilityTemplateManager'.static.GetAbilityTemplateManager();
         ItemState = UnitState.GetItemInSlot(eInvSlot_PrimaryWeapon);

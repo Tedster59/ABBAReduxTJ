@@ -26,6 +26,8 @@ static function array<X2DataTemplate> CreateTemplates()
 	Templates.AddItem(CreateABBReadyForAnythingAbility());
 	Templates.AddItem(AddABBCannonCloseCombatSpecialist());
     Templates.AddItem(AddFullReloadCannon_Crate());
+    Templates.AddItem(AddSingleReload_Crate());
+    Templates.AddItem(AddFullReload_Crate());
 	
 	Templates.AddItem(CreateABBAcidBlobCVAbility());
 	Templates.AddItem(CreateABBAcidBlobMGAbility());
@@ -400,6 +402,90 @@ static function X2AbilityTemplate AddFullReloadCannon_Crate()
     Template.OverrideAbilityAvailabilityFn = none;
 
     return Template;
+}
+
+// Shotgun reloads. Same behavior as SingleReload and FullReload in ABBAReduxTJ, so this mod works without it.
+static function X2AbilityTemplate AddSingleReload_Crate()
+{
+    local X2AbilityTemplate Template;
+
+    // The stock reload already costs one action and does not end the turn.
+    Template = class'X2Ability_DefaultAbilitySet'.static.AddReloadAbility('SingleReload_Crate');
+    Template.IconImage = "img:///BetterIcons.Perks.SingleReload";
+    Template.bDontDisplayInAbilitySummary = false;
+    Template.bDisplayInUITooltip = true;
+    Template.bDisplayInUITacticalText = true;
+    Template.BuildNewGameStateFn = SingleReload_Crate_BuildGameState;
+
+    return Template;
+}
+
+static function X2AbilityTemplate AddFullReload_Crate()
+{
+    local X2AbilityTemplate Template;
+    local X2AbilityCost_ActionPoints ActionPointCost;
+    local X2Condition_UnitInventory InventoryCondition;
+
+    Template = class'X2Ability_DefaultAbilitySet'.static.AddReloadAbility('FullReload_Crate');
+    ActionPointCost = X2AbilityCost_ActionPoints(Template.AbilityCosts[0]);
+    ActionPointCost.iNumPoints = 2;
+    ActionPointCost.bConsumeAllPoints = true;
+
+    InventoryCondition = new class'X2Condition_UnitInventory';
+    InventoryCondition.RelevantSlot = eInvSlot_PrimaryWeapon;
+    InventoryCondition.RequireWeaponCategory = 'shotgun';
+    Template.AbilityShooterConditions.AddItem(InventoryCondition);
+
+    Template.IconImage = "img:///BetterIcons.Perks.FullReload";
+    Template.bDontDisplayInAbilitySummary = false;
+    Template.bDisplayInUITooltip = true;
+    Template.bDisplayInUITacticalText = true;
+    // Leave the reload hotkey and the empty-magazine HUD priority to Single Reload.
+    Template.DefaultKeyBinding = -1;
+    Template.OverrideAbilityAvailabilityFn = none;
+    Template.BuildNewGameStateFn = FullReload_Crate_BuildGameState;
+
+    return Template;
+}
+
+static function XComGameState SingleReload_Crate_BuildGameState(XComGameStateContext Context)
+{
+    return ShotgunReload_BuildGameState(Context, false);
+}
+
+static function XComGameState FullReload_Crate_BuildGameState(XComGameStateContext Context)
+{
+    return ShotgunReload_BuildGameState(Context, true);
+}
+
+// Unlike the stock reload, this always charges the action cost, even with a free reload upgrade.
+static function XComGameState ShotgunReload_BuildGameState(XComGameStateContext Context, bool bFullReload)
+{
+    local XComGameState NewGameState;
+    local XComGameState_Unit UnitState;
+    local XComGameStateContext_Ability AbilityContext;
+    local XComGameState_Ability AbilityState;
+    local XComGameState_Item WeaponState;
+
+    NewGameState = `XCOMHISTORY.CreateNewGameState(true, Context);
+    AbilityContext = XComGameStateContext_Ability(Context);
+    AbilityState = XComGameState_Ability(`XCOMHISTORY.GetGameStateForObjectID(AbilityContext.InputContext.AbilityRef.ObjectID));
+
+    WeaponState = XComGameState_Item(NewGameState.ModifyStateObject(class'XComGameState_Item', AbilityState.SourceWeapon.ObjectID));
+    UnitState = XComGameState_Unit(NewGameState.ModifyStateObject(class'XComGameState_Unit', AbilityContext.InputContext.SourceObject.ObjectID));
+
+    AbilityState.GetMyTemplate().ApplyCost(AbilityContext, AbilityState, UnitState, WeaponState, NewGameState);
+
+    if (bFullReload)
+    {
+        WeaponState.Ammo = WeaponState.GetClipSize();
+    }
+    else
+    {
+        WeaponState.Ammo += 1;
+    }
+
+    return NewGameState;
 }
 
 //Blobs

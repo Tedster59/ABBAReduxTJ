@@ -114,7 +114,8 @@ static function X2AbilityTemplate ABBPistolCloseCombatSpecialist()
     UnitPropertyCondition.ExcludeDead = true;
     UnitPropertyCondition.ExcludeSquadmates = true;
     UnitPropertyCondition.RequireWithinRange = true;
-    UnitPropertyCondition.WithinRange = default.ABBA_PISTOL_CCS_RANGE;
+    // WithinRange is in Unreal units; the config value is in tiles.
+    UnitPropertyCondition.WithinRange = default.ABBA_PISTOL_CCS_RANGE * class'XComWorldData'.const.WORLD_StepSize;
     Template.AbilityTargetConditions.AddItem(UnitPropertyCondition);
     Template.AbilityTargetConditions.AddItem(class'X2Ability_DefaultAbilitySet'.static.OverwatchTargetEffectsCondition());
 
@@ -222,6 +223,8 @@ static function X2AbilityTemplate ABBPistolCloseCombatSpecialistPassive()
     Effect.BuildPersistentEffect(1, true, false);
     Effect.SetDisplayInfo(ePerkBuff_Passive, Template.LocFriendlyName, Template.GetMyHelpText(), Template.IconImage,,, Template.AbilitySourceName);
     Template.AddTargetEffect(Effect);
+
+    Template.BuildNewGameStateFn = TypicalAbility_BuildGameState;
 
     return Template;
 }

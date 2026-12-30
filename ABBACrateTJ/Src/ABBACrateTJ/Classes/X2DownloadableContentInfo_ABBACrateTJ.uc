@@ -37,50 +37,6 @@ static event OnPostTemplatesCreated()
 	AddLootTables();
 }
 
-static function FinalizeUnitAbilitiesForInit(XComGameState_Unit UnitState, out array<AbilitySetupData> SetupData, optional XComGameState StartState, optional XComGameState_Player PlayerState, optional bool bMultiplayerDisplay)
-{
-    local AbilitySetupData             NewSetupData;
-    local XComGameState_Item        ItemState;
-    local X2AbilityTemplateManager  AbilityTemplateManager;
-    local int Index;
-    
-    ItemState = UnitState.GetItemInSlot(eInvSlot_CombatSim);
-    
-    if (ItemState.GetMyTemplateName() == 'ABBTriggerHappyPCS')
-    {
-        AbilityTemplateManager = class'X2AbilityTemplateManager'.static.GetAbilityTemplateManager();    
-            
-        for (Index = SetupData.Length - 1; Index >= 0; Index--)
-        {
-            if (SetupData[Index].TemplateName == 'ABBSpray')
-            {
-                // Unit already has Spray attached to a weapon
-
-                
-                NewSetupData.TemplateName = 'ABBTriggerHappyBonus';
-                NewSetupData.Template = AbilityTemplateManager.FindAbilityTemplate('ABBTriggerHappyBonus');
-                SetupData.AddItem(NewSetupData);
-                
-                return;
-            }
-        }
-    
-        //    If we're still here, this unit doesn't have Spray yet, so add Spray to soldier's primary weapon instead
-        ItemState = UnitState.GetItemInSlot(eInvSlot_PrimaryWeapon);    
-        
-        //    Provided they have one
-        if (ItemState != none)
-        {
-        
-            NewSetupData.TemplateName = 'ABBNonCannonSpray';
-            NewSetupData.Template = AbilityTemplateManager.FindAbilityTemplate('ABBNonCannonSpray');
-            NewSetupData.SourceWeaponRef = ItemState.GetReference();
-
-            SetupData.AddItem(NewSetupData);
-        }
-    }
-}
-
 static function AddLootTables()
 {
 	local X2LootTableManager	LootManager;

@@ -58,7 +58,7 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_CARBINE_Conventional()
 	Template.strImage = "img:///UILibrary_Common.AlienWeapons.AdventAssaultRifle";  
 	Template.WeaponPanelImage = "_ConventionalRifle";                       // used by the UI. Probably determines iconview of the weapon.
 	Template.Tier = 2;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_ADVENT_CARBINE_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_CARBINE_CONVENTIONAL_BASEDAMAGE;
@@ -120,7 +120,7 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_CARBINE_Magnetic()
 	Template.WeaponPanelImage = "_MagneticRifle";                       // used by the UI. Probably determines iconview of the weapon.
 	Template.EquipSound = "Magnetic_Weapon_Equip";
 	Template.Tier = 4;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_ADVENT_CARBINE_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_CARBINE_MAGNETIC_BASEDAMAGE;
@@ -181,7 +181,7 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_CARBINE_Beam()
 	Template.WeaponPanelImage = "_BeamRifle";                       // used by the UI. Probably determines iconview of the weapon.
 	Template.EquipSound = "Beam_Weapon_Equip";
 	Template.Tier = 5;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_ADVENT_CARBINE_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_CARBINE_BEAM_BASEDAMAGE;

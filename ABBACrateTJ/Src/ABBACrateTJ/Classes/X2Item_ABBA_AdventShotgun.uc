@@ -58,7 +58,7 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_SHOTGUN_Conventional()
 	Template.strImage = "img:///NewAdventWeapons.UI_AdvShotgun";  
 	Template.WeaponPanelImage = "_ConventionalRifle";                       // used by the UI. Probably determines iconview of the weapon.
 	Template.Tier = 2;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_ADVENT_SHOTGUN_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_SHOTGUN_CONVENTIONAL_BASEDAMAGE;
@@ -75,8 +75,8 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_SHOTGUN_Conventional()
 	Template.Abilities.AddItem('ABBBreach');
 	Template.Abilities.AddItem('Overwatch');
 	Template.Abilities.AddItem('OverwatchShot');
-	Template.Abilities.AddItem('SingleReload');
-	Template.Abilities.AddItem('FullReload');
+	Template.Abilities.AddItem('SingleReload_Crate');
+	Template.Abilities.AddItem('FullReload_Crate');
 	Template.Abilities.AddItem('HotLoadAmmo');
 	Template.Abilities.AddItem('DeepCover');
 	
@@ -122,7 +122,7 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_SHOTGUN_Magnetic()
 	Template.WeaponPanelImage = "_MagneticRifle";                       // used by the UI. Probably determines iconview of the weapon.
 	Template.EquipSound = "Magnetic_Weapon_Equip";
 	Template.Tier = 4;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_ADVENT_SHOTGUN_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_SHOTGUN_MAGNETIC_BASEDAMAGE;
@@ -139,8 +139,8 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_SHOTGUN_Magnetic()
 	Template.Abilities.AddItem('ABBBreach');
 	Template.Abilities.AddItem('Overwatch');
 	Template.Abilities.AddItem('OverwatchShot');
-	Template.Abilities.AddItem('SingleReload');
-	Template.Abilities.AddItem('FullReload');
+	Template.Abilities.AddItem('SingleReload_Crate');
+	Template.Abilities.AddItem('FullReload_Crate');
 	Template.Abilities.AddItem('HotLoadAmmo');
 	Template.Abilities.AddItem('DeepCover');
 	
@@ -185,7 +185,7 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_SHOTGUN_Beam()
 	Template.WeaponPanelImage = "_BeamRifle";                       // used by the UI. Probably determines iconview of the weapon.
 	Template.EquipSound = "Beam_Weapon_Equip";
 	Template.Tier = 5;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 
 	Template.RangeAccuracy = default.ABBA_ADVENT_SHOTGUN_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_SHOTGUN_BEAM_BASEDAMAGE;
@@ -202,8 +202,8 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_SHOTGUN_Beam()
 	Template.Abilities.AddItem('ABBBreach');
 	Template.Abilities.AddItem('Overwatch');
 	Template.Abilities.AddItem('OverwatchShot');
-	Template.Abilities.AddItem('SingleReload');
-	Template.Abilities.AddItem('FullReload');
+	Template.Abilities.AddItem('SingleReload_Crate');
+	Template.Abilities.AddItem('FullReload_Crate');
 	Template.Abilities.AddItem('HotLoadAmmo');
 	Template.Abilities.AddItem('DeepCover');
 	

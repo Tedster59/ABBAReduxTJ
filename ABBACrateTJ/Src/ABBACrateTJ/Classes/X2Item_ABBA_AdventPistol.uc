@@ -52,7 +52,7 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_PISTOL_Conventional()
 	Template.strImage = "img:///NewAdventWeapons.UI_AdvPistol";  
 	Template.WeaponPanelImage = "_ConventionalRifle";                       // used by the UI. Probably determines iconview of the weapon.
 	Template.Tier = 2;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 	Template.bCanBeDodged = false;
 	Template.RangeAccuracy = default.ABBA_ADVENT_PISTOL_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_PISTOL_CONVENTIONAL_BASEDAMAGE;
@@ -122,7 +122,7 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_PISTOL_Magnetic()
 	Template.WeaponPanelImage = "_MagneticRifle";                       // used by the UI. Probably determines iconview of the weapon.
 	Template.EquipSound = "Secondary_Weapon_Equip_Magnetic";
 	Template.Tier = 4;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 	Template.bCanBeDodged = false;
 	Template.RangeAccuracy = default.ABBA_ADVENT_PISTOL_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_PISTOL_MAGNETIC_BASEDAMAGE;
@@ -191,7 +191,7 @@ static function X2DataTemplate CreateTemplate_ABBA_ADVENT_PISTOL_Beam()
 	Template.WeaponPanelImage = "_BeamRifle";                       // used by the UI. Probably determines iconview of the weapon.
 	Template.EquipSound = "Secondary_Weapon_Equip_Beam";
 	Template.Tier = 5;
-	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeponLoot.WeaponCase"));
+	Template.LootStaticMesh = StaticMesh(`CONTENT.RequestGameArchetype("ABB_WeaponLoot.WeaponCase"));
 	Template.bCanBeDodged = false;
 	Template.RangeAccuracy = default.ABBA_ADVENT_PISTOL_RANGE;
 	Template.BaseDamage = default.ABBA_ADVENT_PISTOL_BEAM_BASEDAMAGE;
