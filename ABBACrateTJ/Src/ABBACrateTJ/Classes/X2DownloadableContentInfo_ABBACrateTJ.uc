@@ -26,6 +26,203 @@ static event OnLoadedSavedGame()
 {}
 
 /// <summary>
+/// Called every time a save is loaded directly into the strategy layer.
+/// Repairs campaigns that were started with the original ABBArsenalForLWOTC. Does nothing if there is nothing to repair.
+/// </summary>
+static event OnLoadedSavedGameToStrategy()
+{
+	RefillLootCrateDecks();
+	ConvertExoticLootCrates();
+}
+
+// The Enforcer Rifle, Breaker Rifle and Pistol used to be in the exotic (T1E/T2E/T3E) decks. Decks are saved in the
+// player's profile and are only filled when the tech is first created, so add any weapons that are missing from them.
+static private function RefillLootCrateDecks()
+{
+	local X2ItemTemplateManager	ItemMgr;
+	local X2CardManager			CardMgr;
+	local X2DataTemplate		DataTemplate;
+	local X2ItemTemplate		ItemTemplate;
+	local array<name>			DeckNames;
+	local array<string>			CardLabels;
+	local name					DeckName;
+
+	ItemMgr = class'X2ItemTemplateManager'.static.GetItemTemplateManager();
+	CardMgr = class'X2CardManager'.static.GetCardManager();
+
+	DeckNames.AddItem('T1AdventWeaponLoot');
+	DeckNames.AddItem('T2AdventWeaponLoot');
+	DeckNames.AddItem('T3AdventWeaponLoot');
+
+	foreach DeckNames(DeckName)
+	{
+		CardLabels.Length = 0;
+		CardMgr.GetAllCardsInDeck(DeckName, CardLabels);
+
+		foreach ItemMgr.IterateTemplates(DataTemplate, none)
+		{
+			ItemTemplate = X2ItemTemplate(DataTemplate);
+
+			if (ItemTemplate != none
+				&& ItemTemplate.RewardDecks.Find(DeckName) != INDEX_NONE
+				&& CardLabels.Find(string(ItemTemplate.DataName)) == INDEX_NONE)
+			{
+				CardMgr.AddCardToDeck(DeckName, string(ItemTemplate.DataName));
+				`log("Added" @ ItemTemplate.DataName @ "to reward deck" @ DeckName,, 'ABBACrateTJ');
+			}
+		}
+	}
+}
+
+// Replaces leftover exotic crates, and Proving Ground projects that were opening one, with the standard ones of the same tier.
+static private function ConvertExoticLootCrates()
+{
+	local XComGameStateHistory						History;
+	local XComGameState								NewGameState;
+	local XComGameState_HeadquartersXCom			XComHQ;
+	local XComGameState_HeadquartersProjectResearch	ProjectState;
+	local XComGameState_Item						ItemState, NewItemState;
+	local XComGameState_Tech						TechState;
+	local X2ItemTemplateManager						ItemMgr;
+	local X2StrategyElementTemplateManager			StratMgr;
+	local X2ItemTemplate							NewItemTemplate;
+	local StateObjectReference						ItemRef, NewTechRef;
+	local name										OldName, NewName;
+	local int										Index;
+	local bool										bChanged;
+
+	History = `XCOMHISTORY;
+	ItemMgr = class'X2ItemTemplateManager'.static.GetItemTemplateManager();
+	StratMgr = class'X2StrategyElementTemplateManager'.static.GetStrategyElementTemplateManager();
+
+	NewGameState = class'XComGameStateContext_ChangeContainer'.static.CreateChangeState("ABBACrateTJ: Convert exotic loot crates");
+	XComHQ = XComGameState_HeadquartersXCom(History.GetSingleGameStateObjectForClass(class'XComGameState_HeadquartersXCom'));
+	XComHQ = XComGameState_HeadquartersXCom(NewGameState.ModifyStateObject(class'XComGameState_HeadquartersXCom', XComHQ.ObjectID));
+
+	for (Index = XComHQ.Inventory.Length - 1; Index >= 0; Index--)
+	{
+		ItemRef = XComHQ.Inventory[Index];
+		ItemState = XComGameState_Item(History.GetGameStateForObjectID(ItemRef.ObjectID));
+		if (ItemState == none)
+		{
+			continue;
+		}
+
+		OldName = ItemState.GetMyTemplateName();
+		NewName = GetStandardCrateName(OldName);
+
+		// If the old template still exists then the original mod is still active, so leave its crates alone.
+		if (NewName == '' || ItemMgr.FindItemTemplate(OldName) != none)
+		{
+			continue;
+		}
+
+		NewItemTemplate = ItemMgr.FindItemTemplate(NewName);
+		if (NewItemTemplate == none)
+		{
+			continue;
+		}
+
+		XComHQ.Inventory.Remove(Index, 1);
+		NewGameState.RemoveStateObject(ItemRef.ObjectID);
+		bChanged = true;
+
+		if (ItemState.Quantity > 0)
+		{
+			NewItemState = NewItemTemplate.CreateInstanceFromTemplate(NewGameState);
+			NewItemState.Quantity = ItemState.Quantity;
+			XComHQ.PutItemInInventory(NewGameState, NewItemState);
+		}
+
+		`log("Converted" @ ItemState.Quantity @ OldName @ "to" @ NewName,, 'ABBACrateTJ');
+	}
+
+	for (Index = 0; Index < XComHQ.Projects.Length; Index++)
+	{
+		ProjectState = XComGameState_HeadquartersProjectResearch(History.GetGameStateForObjectID(XComHQ.Projects[Index].ObjectID));
+		if (ProjectState == none)
+		{
+			continue;
+		}
+
+		TechState = XComGameState_Tech(History.GetGameStateForObjectID(ProjectState.ProjectFocus.ObjectID));
+		if (TechState == none)
+		{
+			continue;
+		}
+
+		OldName = TechState.GetMyTemplateName();
+		NewName = GetStandardTechName(OldName);
+		if (NewName == '' || StratMgr.FindStrategyElementTemplate(OldName) != none)
+		{
+			continue;
+		}
+
+		NewTechRef = FindTechRef(NewName);
+		if (NewTechRef.ObjectID == 0)
+		{
+			continue;
+		}
+
+		ProjectState = XComGameState_HeadquartersProjectResearch(NewGameState.ModifyStateObject(ProjectState.Class, ProjectState.ObjectID));
+		ProjectState.ProjectFocus = NewTechRef;
+		bChanged = true;
+
+		`log("Converted project" @ OldName @ "to" @ NewName,, 'ABBACrateTJ');
+	}
+
+	if (bChanged)
+	{
+		`XCOMGAME.GameRuleset.SubmitGameState(NewGameState);
+	}
+	else
+	{
+		History.CleanupPendingGameState(NewGameState);
+	}
+}
+
+static private function name GetStandardCrateName(name ExoticName)
+{
+	switch (ExoticName)
+	{
+		case 'T1EAdventWeaponLootCrate': return 'T1AdventWeaponLootCrate';
+		case 'T2EAdventWeaponLootCrate': return 'T2AdventWeaponLootCrate';
+		case 'T3EAdventWeaponLootCrate': return 'T3AdventWeaponLootCrate';
+		default: return '';
+	}
+}
+
+static private function name GetStandardTechName(name ExoticName)
+{
+	switch (ExoticName)
+	{
+		case 'UnlockT1EAdventLootCrate': return 'UnlockT1AdventLootCrate';
+		case 'UnlockT2EAdventLootCrate': return 'UnlockT2AdventLootCrate';
+		case 'UnlockT3EAdventLootCrate': return 'UnlockT3AdventLootCrate';
+		case 'UnlockT1EAdventLootCrateFree': return 'UnlockT1AdventLootCrateFree';
+		case 'UnlockT2EAdventLootCrateFree': return 'UnlockT2AdventLootCrateFree';
+		case 'UnlockT3EAdventLootCrateFree': return 'UnlockT3AdventLootCrateFree';
+		default: return '';
+	}
+}
+
+static private function StateObjectReference FindTechRef(name TechName)
+{
+	local XComGameState_Tech	TechState;
+	local StateObjectReference	EmptyRef;
+
+	foreach `XCOMHISTORY.IterateByClassType(class'XComGameState_Tech', TechState)
+	{
+		if (TechState.GetMyTemplateName() == TechName)
+		{
+			return TechState.GetReference();
+		}
+	}
+
+	return EmptyRef;
+}
+
+/// <summary>
 /// Called when the player starts a new campaign while this DLC / Mod is installed
 /// </summary>
 static event InstallNewCampaign(XComGameState StartState)
